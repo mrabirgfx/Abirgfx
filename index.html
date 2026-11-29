@@ -3,154 +3,103 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Creative Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abir Saha | Creative Designer</title>
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#0b1020;
- color:white;
-}
-header{
- padding:22px 8%;
- display:flex;
- justify-content:space-between;
- align-items:center;
- background:#111a30;
-}
-.logo{font-size:23px;color:#61d9ff;font-weight:bold}
-nav a{
- color:white;text-decoration:none;
- margin-left:18px;font-size:14px;
-}
-.hero{
- padding:75px 8%;
- text-align:center;
- background:linear-gradient(135deg,#162a50,#101326);
-}
-.hero h1{font-size:42px;margin:15px 0}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:#0b1020;color:white;font-family:Arial,sans-serif}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;background:#111a30;flex-wrap:wrap;gap:15px}
+.logo{font-size:23px;font-weight:bold;color:#61d9ff}
+nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
+.hero{padding:85px 8%;text-align:center;background:linear-gradient(135deg,#172e53,#101326)}
+.hero h1{font-size:45px;margin:15px 0}
 .hero h1 span{color:#61d9ff}
 .hero p{color:#bdc9dc;line-height:1.8}
-.btn{
- display:inline-block;padding:13px 25px;
- background:#28bce9;color:#061321;
- border-radius:25px;text-decoration:none;
- font-weight:bold;margin-top:15px;
-}
-section{padding:55px 8%}
-h2{text-align:center;font-size:29px}
-.about{
- text-align:center;color:#c1cce0;
- line-height:1.9;max-width:650px;margin:auto;
-}
-.gallery{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
- gap:22px;margin-top:30px;
-}
-.card{
- background:#17233d;
- border-radius:16px;
- overflow:hidden;
- padding:15px;
- text-align:center;
-}
-.card svg{width:100%;height:155px}
+.btn{display:inline-block;padding:13px 25px;background:#28bce9;color:#061321;border-radius:25px;text-decoration:none;font-weight:bold;margin:10px 5px}
+.outline{border:1px solid #61d9ff;color:#61d9ff;background:transparent}
+section{padding:60px 8%}
+h2{text-align:center;font-size:30px}
+.about{text-align:center;color:#bdc9dc;line-height:1.9;max-width:650px;margin:auto}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:30px}
+.card{background:#17233d;border:1px solid #263d60;border-radius:16px;padding:18px;text-align:center}
+.art{height:150px;border-radius:12px;background:linear-gradient(135deg,#236a9d,#61d9ff);display:flex;align-items:center;justify-content:center;font-size:65px}
 .card h3{color:#61d9ff}
-.card p{color:#b8c6d9;font-size:14px}
+.card p{color:#bdc9dc}
 .contact{text-align:center;background:#111a30}
-footer{
- text-align:center;padding:22px;color:#9baac2;
-}
+.contact p{color:#bdc9dc}
+footer{text-align:center;padding:25px;color:#9baac2}
 @media(max-width:600px){
- header{padding:18px 5%;flex-wrap:wrap;gap:15px}
- nav a{margin-left:8px;font-size:12px}
- .hero h1{font-size:32px}
- section{padding:40px 6%}
+.hero h1{font-size:34px}
+header{justify-content:center}
+nav{text-align:center}
+section{padding:45px 6%}
 }
 </style>
 </head>
 <body>
 
 <header>
- <div class="logo">MY PORTFOLIO</div>
+ <div class="logo">ABIR SAHA.</div>
  <nav>
   <a href="#home">Home</a>
   <a href="#about">About</a>
-  <a href="#projects">Projects</a>
+  <a href="#projects">Portfolio</a>
   <a href="#contact">Contact</a>
  </nav>
 </header>
 
 <div class="hero" id="home">
- <p>WELCOME TO MY PORTFOLIO</p>
- <h1>Hello, I'm <span>Creative Designer</span></h1>
- <p>Welcome to my personal portfolio website.<br>
- Explore my creative work and projects.</p>
+ <p>WELCOME TO MY CREATIVE WORLD</p>
+ <h1>I'm <span>Abir Saha</span></h1>
+ <h3>Creative Designer</h3>
+ <p>I am professional graphics designer.<br>
+ Creating beautiful and creative designs.</p>
  <a class="btn" href="#projects">Explore My Work</a>
+ <a class="btn outline" href="#contact">Contact Me</a>
 </div>
 
 <section id="about">
  <h2>About Me</h2>
  <p class="about">
- Hello! I am a creative person who loves design,
- technology and creativity. This is my personal
- portfolio where I showcase my work and projects.
+ Hello! I'm Abir Saha, a Creative Designer.
+ I am professional graphics designer.
+ Welcome to my portfolio. Explore my creative
+ projects and graphic design work.
  </p>
 </section>
 
 <section id="projects">
- <h2>My Creative Projects</h2>
+ <h2>My Portfolio</h2>
  <div class="gallery">
-
   <div class="card">
-   <svg viewBox="0 0 300 170">
-    <rect width="300" height="170" rx="15" fill="#263c68"/>
-    <circle cx="150" cy="80" r="45" fill="#61d9ff"/>
-    <path d="M100 140 Q150 65 200 140" fill="#f6bd60"/>
-    <circle cx="135" cy="72" r="5" fill="#17233d"/>
-    <circle cx="165" cy="72" r="5" fill="#17233d"/>
-   </svg>
-   <h3>Creative Profile</h3>
-   <p>Personal profile illustration</p>
+   <div class="art">🎨</div>
+   <h3>Creative Graphics</h3>
+   <p>Creative graphic design showcase.</p>
   </div>
-
   <div class="card">
-   <svg viewBox="0 0 300 170">
-    <rect width="300" height="170" rx="15" fill="#263c68"/>
-    <rect x="75" y="25" width="150" height="115" rx="10" fill="#61d9ff"/>
-    <rect x="90" y="40" width="120" height="12" rx="5" fill="#17233d"/>
-    <rect x="90" y="65" width="75" height="55" rx="5" fill="#f6bd60"/>
-    <rect x="175" y="65" width="35" height="55" rx="5" fill="#17233d"/>
-   </svg>
-   <h3>Web Design</h3>
-   <p>Modern website concept</p>
+   <div class="art">✏️</div>
+   <h3>Vector Artwork</h3>
+   <p>Modern vector illustration showcase.</p>
   </div>
-
   <div class="card">
-   <svg viewBox="0 0 300 170">
-    <rect width="300" height="170" rx="15" fill="#263c68"/>
-    <path d="M150 20 L220 80 L150 145 L80 80Z" fill="#f6bd60"/>
-    <circle cx="150" cy="80" r="34" fill="#61d9ff"/>
-    <path d="M125 80 L145 100 L180 55" stroke="#17233d" stroke-width="8" fill="none"/>
-   </svg>
-   <h3>Graphic Design</h3>
-   <p>Creative vector artwork</p>
+   <div class="art">💻</div>
+   <h3>Digital Design</h3>
+   <p>Creative digital design projects.</p>
   </div>
-
  </div>
 </section>
 
 <section class="contact" id="contact">
  <h2>Contact Me</h2>
- <p>Thank you for visiting my portfolio!</p>
- <a class="btn" href="mailto:hello@example.com">Email Me</a>
+ <p>Let's work together on your next creative project.</p>
+ <p>Phone: +8801784892574</p>
+ <p>Email: sahaabir939@gmail.com</p>
+ <a class="btn" href="https://wa.me/8801784892574">WhatsApp Me</a>
+ <a class="btn outline" href="mailto:sahaabir939@gmail.com">Send Email</a>
 </section>
 
 <footer>
- © 2026 My Portfolio | All Rights Reserved
+ © 2026 Abir Saha | All Rights Reserved
 </footer>
 
 </body>
