@@ -29,15 +29,67 @@ section{padding:76px 0}.section-tag{text-align:center;color:var(--cyan);font-siz
 @media(max-width:800px){.review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.review-grid{grid-template-columns:1fr}.review-form{padding:20px 16px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.chat-float{right:12px;bottom:12px;padding:11px 14px;font-size:13px}}
 
+
+/* Creative team */
+.team-section{background:linear-gradient(180deg,rgba(17,29,53,.28),transparent 70%)}
+.team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:900px;margin:30px auto 0}
+.team-card{position:relative;overflow:hidden;min-width:0;background:linear-gradient(145deg,#142440,#0d192d);border:1px solid #2b4567;border-radius:22px;padding:26px;box-shadow:0 14px 34px rgba(0,0,0,.16);transition:transform .22s,border-color .22s}
+.team-card:hover{transform:translateY(-5px);border-color:var(--cyan)}
+.team-top{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.team-avatar{width:76px;height:76px;flex:0 0 76px;border-radius:20px;display:grid;place-items:center;background:linear-gradient(135deg,#55ddf5,#398cff);color:#071326;font-size:25px;font-weight:900;letter-spacing:1px;box-shadow:0 8px 22px rgba(57,140,255,.18)}
+.team-card:nth-child(2) .team-avatar{background:linear-gradient(135deg,#a9a0ff,#55ddf5)}
+.team-role{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+.team-name{font-size:22px;line-height:1.25;margin:4px 0 0;overflow-wrap:anywhere}
+.team-expertise{color:var(--muted);font-size:14px;min-height:44px;margin:0 0 18px}
+.team-details{display:grid;gap:9px;margin-bottom:20px}
+.team-detail{display:flex;align-items:flex-start;gap:9px;color:#dce6f5;font-size:13px;overflow-wrap:anywhere}
+.team-detail .detail-icon{color:var(--cyan);width:18px;flex:0 0 18px;text-align:center}
+.team-actions{display:flex;gap:9px;flex-wrap:wrap}
+.team-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:1 1 120px;min-height:42px;padding:10px 12px;border-radius:12px;font-size:13px;font-weight:800;text-align:center;background:#20b968;color:#062414}
+.team-btn.email{background:transparent;border:1px solid #456181;color:#eaf4ff}
+.team-btn.disabled{background:#202e45;color:#8e9db3;border:1px solid #344966;cursor:default}
+.team-note{text-align:center;color:var(--muted);font-size:12px;margin:22px auto 0;max-width:650px}
+@media(max-width:620px){.team-grid{grid-template-columns:1fr;gap:14px}.team-card{padding:21px}.team-name{font-size:20px}.team-expertise{min-height:0}}
+
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><div class="nav-top"><a class="brand" href="#home">SHAKIL<span>.</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰ <span class="menu-label">Menu</span></button></div><nav id="main-nav"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="wrap nav"><div class="nav-top"><a class="brand" href="#home">SHAKIL<span>.</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰ <span class="menu-label">Menu</span></button></div><nav id="main-nav"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#team">Our Team</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav></div></header>
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid"><div class="hero-copy"><div class="eyebrow">Creative mind · Visual storyteller</div><h1>Hi, I'm <span>Shakil Ahmed</span></h1><div class="headline-ticker" aria-label="Shakil Ahmed, Creative Designer"><span>SHAKIL AHMED&nbsp; ✦ &nbsp;CREATIVE DESIGNER&nbsp; ✦ &nbsp;BRAND IDENTITY&nbsp; ✦ &nbsp;VISUAL STORYTELLER&nbsp; ✦ &nbsp;</span></div><p class="lead">I turn ideas into visuals that make people stop, look and remember.</p><p class="sub">I'm a professional graphic designer passionate about thoughtful design, strong visual identities and creative details. Let's make your next idea stand out.</p><div class="actions"><a class="btn" href="#portfolio">Explore My Work</a><a class="btn secondary" href="#contact">Let's Talk</a></div></div><div class="profile-wrap"><figure class="profile-frame"><img src="shakil-profile.png" alt="Shakil Ahmed profile photo"></figure></div></div></section>
 <section id="about"><div class="wrap"><div class="section-tag">A little about me</div><h2 class="section-title">Design with purpose. Create with passion.</h2><div class="about-box">Hello! I'm <strong>Shakil Ahmed</strong>, a Creative Designer. I believe great design is more than decoration — it communicates a message, builds trust and creates a memorable connection. I enjoy turning concepts into clean, engaging and meaningful visuals.</div></div></section>
 <section id="services"><div class="wrap"><div class="section-tag">What I do</div><h2 class="section-title">Creative Design Services</h2><p class="section-intro">A few design categories I work with. Explore the areas where ideas become visual experiences.</p><div class="services"><div class="service"><div class="ico">✦</div><h3>Logo Design</h3><p>Distinctive marks that help a brand become recognizable.</p></div><div class="service"><div class="ico">◈</div><h3>Brand Identity</h3><p>Consistent colors, typography and visual direction for brands.</p></div><div class="service"><div class="ico">▧</div><h3>Social Media Design</h3><p>Eye-catching posts and promotional graphics for digital platforms.</p></div><div class="service"><div class="ico">✎</div><h3>Vector Artwork</h3><p>Clean illustrations, icons and scalable vector visuals.</p></div><div class="service"><div class="ico">▣</div><h3>Poster &amp; Flyer</h3><p>Clear, engaging layouts that bring a message to life.</p></div><div class="service"><div class="ico">⌘</div><h3>Digital Graphics</h3><p>Creative visual assets for websites and online projects.</p></div></div></div></section>
 <section id="portfolio"><div class="wrap"><div class="section-tag">Selected concepts</div><h2 class="section-title">My Creative Gallery</h2><p class="section-intro">A sample gallery layout. Replace these demo cards with your real design work whenever you're ready.</p><div class="filters"><button class="filter active" data-filter="all" type="button">All</button><button class="filter" data-filter="logo" type="button">Logo</button><button class="filter" data-filter="brand" type="button">Branding</button><button class="filter" data-filter="social" type="button">Social Media</button><button class="filter" data-filter="vector" type="button">Vector Art</button></div><div class="projects"><article class="project" data-category="logo"><div class="art a">A✦</div><h3>Logo Concept</h3><p>Minimal identity concept · Demo</p></article><article class="project" data-category="brand"><div class="art b">BRAND</div><h3>Brand Identity</h3><p>Color and typography direction · Demo</p></article><article class="project" data-category="social"><div class="art c">SOCIAL</div><h3>Social Campaign</h3><p>Promotional visual concept · Demo</p></article><article class="project" data-category="vector"><div class="art d">VECTOR</div><h3>Vector Artwork</h3><p>Illustration style concept · Demo</p></article><article class="project" data-category="logo"><div class="art e">◆</div><h3>Geometric Mark</h3><p>Modern logo exploration · Demo</p></article><article class="project" data-category="social"><div class="art f">DESIGN</div><h3>Digital Poster</h3><p>Typography-led poster concept · Demo</p></article></div><p class="note">Demo artwork is used as a placeholder. Add your original work to make this gallery your own.</p></div></section>
+
+
+<section class="team-section" id="team"><div class="wrap">
+<div class="section-tag">The people behind the creativity</div>
+<h2 class="section-title">Meet Our Creative Team</h2>
+<p class="section-intro">Connect directly with our designers for posters, publicity artwork and creative projects.</p>
+<div class="team-grid">
+<article class="team-card">
+<div class="team-top"><div class="team-avatar" aria-hidden="true">AH</div><div><div class="team-role">Team Member 01</div><h3 class="team-name">Arif Hasan</h3></div></div>
+<p class="team-expertise">Specialist in Natok &amp; Music Poster Design.</p>
+<div class="team-details">
+<div class="team-detail"><span class="detail-icon">✦</span><span>Natok &amp; Music Poster Design</span></div>
+<div class="team-detail"><span class="detail-icon">☎</span><a href="tel:+8801619955158">+880 1619 955 158</a></div>
+<div class="team-detail"><span class="detail-icon">✉</span><a href="mailto:arifhasandesien58@gmail.com">arifhasandesien58@gmail.com</a></div>
+</div>
+<div class="team-actions"><a class="team-btn" href="https://wa.me/8801619955158?text=Hello%20Arif%2C%20I%20found%20your%20profile%20on%20Shakil%20Ahmed%27s%20website." target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="team-btn email" href="mailto:arifhasandesien58@gmail.com">Email</a></div>
+</article>
+<article class="team-card">
+<div class="team-top"><div class="team-avatar" aria-hidden="true">HJ</div><div><div class="team-role">Team Member 02</div><h3 class="team-name">Hafiz Mahmud Joy</h3></div></div>
+<p class="team-expertise">Specialist in Publicity Design &amp; Poster Design.</p>
+<div class="team-details">
+<div class="team-detail"><span class="detail-icon">✦</span><span>Publicity Designer · Poster Designer</span></div>
+<div class="team-detail"><span class="detail-icon">☎</span><a href="tel:+8801816056355">+880 1816 056 355</a></div>
+<div class="team-detail"><span class="detail-icon">✉</span><a href="mailto:rahmanmdhafizur2023@gmail.com">rahmanmdhafizur2023@gmail.com</a></div>
+</div>
+<div class="team-actions"><a class="team-btn" href="https://wa.me/8801816056355?text=Hello%20Hafiz%2C%20I%20found%20your%20profile%20on%20Shakil%20Ahmed%27s%20website." target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="team-btn email" href="mailto:rahmanmdhafizur2023@gmail.com">Email</a></div>
+</article>
+</div>
+
+</div></section>
 
 <section class="reviews-section" id="reviews"><div class="wrap">
 <div class="section-tag">Kind words</div><h2 class="section-title">Client Reviews</h2>
