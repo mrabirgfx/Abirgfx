@@ -1,175 +1,52 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="bn">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Shakil Ahmed — Creative Graphic Designer. Explore logo design, branding, social media and vector artwork.">
-<meta name="theme-color" content="#080f20">
-<title>Shakil Ahmed | Creative Designer</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>Shakil Food House | Fresh Fast Food</title>
+<meta name="description" content="Shakil Food House — সুস্বাদু ফাস্ট ফুড, সহজ অনলাইন অর্ডার ও হোম ডেলিভারি।">
 <style>
-:root{--bg:#080f20;--panel:#111d35;--panel2:#172743;--cyan:#55ddf5;--blue:#398cff;--text:#f5f8ff;--muted:#aab8cf}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.6}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{position:sticky;top:0;z-index:5;background:rgba(8,15,32,.92);backdrop-filter:blur(12px);border-bottom:1px solid #233451}
-.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:1px;font-size:20px}.brand span{color:var(--cyan)}
-nav{display:flex;gap:24px;flex-wrap:wrap}nav a{font-size:14px;color:var(--muted)}nav a:hover{color:var(--cyan)}
-.hero{padding:76px 0 65px;background:radial-gradient(ellipse at 80% 20%,#153d63 0,transparent 42%),linear-gradient(130deg,#0b1730,#080f20 70%)}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:34px}
-.eyebrow{color:var(--cyan);font-size:13px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
-h1{font-size:clamp(42px,6vw,70px);line-height:1.05;margin:14px 0 18px;letter-spacing:-2px}h1 span{display:inline-block;color:var(--cyan);background:linear-gradient(90deg,#55ddf5,#ffffff,#55ddf5);background-size:220% auto;background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:nameGlow 3s linear infinite,headlineFloat 2.8s ease-in-out infinite}
-@keyframes nameGlow{to{background-position:220% center}}
-@keyframes headlineFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-.headline-ticker{margin-top:18px;max-width:560px;overflow:hidden;border-top:1px solid rgba(85,221,245,.25);border-bottom:1px solid rgba(85,221,245,.25);padding:9px 0;color:var(--cyan);font-size:13px;font-weight:800;letter-spacing:2px;white-space:nowrap}
-.headline-ticker span{display:inline-block;padding-left:100%;animation:tickerMove 16s linear infinite}
-@keyframes tickerMove{to{transform:translateX(-100%)}}
-@media(prefers-reduced-motion:reduce){h1 span,.headline-ticker span{animation:none}}
-.lead{font-size:18px;color:#d0d9e8;max-width:650px}.sub{color:var(--muted);max-width:620px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border-radius:30px;font-weight:800;background:linear-gradient(100deg,var(--cyan),#7daaff);color:#071326}.btn.secondary{background:transparent;border:1px solid #456181;color:var(--text)}
-.profile-wrap{display:flex;justify-content:center;align-items:flex-end}.profile-frame{width:min(315px,70vw);height:auto;padding:0;margin:0;background:transparent;border:0;border-radius:0;box-shadow:none;transform:none;position:relative;line-height:0}.profile-frame:before{content:none;display:none}.profile-frame img{width:100%;height:auto;max-height:455px;object-fit:contain;object-position:center bottom;border:0;border-radius:0;display:block;filter:drop-shadow(0 18px 28px rgba(0,0,0,.28))}
-section{padding:76px 0}.section-tag{text-align:center;color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}.section-title{text-align:center;font-size:clamp(30px,4vw,42px);margin:7px 0 12px}.section-intro{text-align:center;color:var(--muted);max-width:690px;margin:0 auto 34px}
-.about-box{max-width:850px;margin:auto;background:linear-gradient(135deg,var(--panel),#0e1a30);border:1px solid #263d5d;padding:30px;border-radius:22px;color:#d4deed;text-align:center}.about-box strong{color:var(--cyan)}
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service,.project{background:var(--panel);border:1px solid #263b59;border-radius:18px;padding:22px;transition:.2s}.service:hover,.project:hover{transform:translateY(-5px);border-color:var(--cyan)}.service .ico{font-size:30px}.service h3,.project h3{margin:10px 0 5px}.service p,.project p{color:var(--muted);font-size:14px;margin:0}
-.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:25px 0}.filter{border:1px solid #365171;background:transparent;color:var(--muted);border-radius:25px;padding:9px 16px;cursor:pointer}.filter.active,.filter:hover{background:var(--cyan);color:#071326;border-color:var(--cyan)}
-.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.art{height:155px;border-radius:13px;display:grid;place-items:center;font-size:46px;font-weight:900;letter-spacing:2px;margin-bottom:15px;overflow:hidden}.art.a{background:linear-gradient(135deg,#213d75,#55ddf5);color:#071326}.art.b{background:linear-gradient(135deg,#6d3b98,#f3a6cf)}.art.c{background:linear-gradient(135deg,#f1b65d,#e96b53);color:#27152a}.art.d{background:linear-gradient(135deg,#193d46,#5ed7b0)}.art.e{background:linear-gradient(135deg,#292b55,#9c9fff)}.art.f{background:linear-gradient(135deg,#35465f,#a9c5e9)}
-.note{text-align:center;color:var(--muted);font-size:12px;margin-top:18px}
-.contact{background:linear-gradient(135deg,#102644,#10182c);border-top:1px solid #263b59;border-bottom:1px solid #263b59}.contact-card{text-align:center;max-width:760px;margin:auto}.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}.contact-links a{border:1px solid #385574;border-radius:25px;padding:10px 17px;color:#dceaff}.contact-links a:hover{border-color:var(--cyan);color:var(--cyan)}
-.projects.showcase{align-items:start}.project{padding:12px;overflow:hidden}.project-image{width:100%;aspect-ratio:1.45/1;object-fit:cover;display:block;border-radius:12px}.project-meta{padding:8px 7px 7px}.project-meta span{font-size:10px;letter-spacing:1.8px;color:var(--cyan);font-weight:900}.project-meta h3{font-size:20px;margin:6px 0}.project-meta p{margin:0;color:var(--muted);font-size:13px}\nfooter{text-align:center;padding:25px;color:#8495ae;font-size:13px}
-
-.resume-card,.review-card{max-width:900px;margin:0 auto;background:linear-gradient(135deg,#111d35,#0d1a30);border:1px solid #294363;border-radius:24px;box-shadow:0 18px 50px rgba(0,0,0,.18)}
-.resume-card{padding:34px;display:grid;grid-template-columns:1fr 180px;gap:28px;align-items:center}.resume-kicker{font-size:11px;letter-spacing:2px;color:var(--cyan);font-weight:900}.resume-copy h3{font-size:clamp(25px,4vw,34px);line-height:1.2;margin:10px 0}.resume-copy p{color:#c1cde0;max-width:650px}.skill-tags{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}.skill-tags span{font-size:12px;color:#d9f8ff;border:1px solid #315675;background:#102743;border-radius:20px;padding:7px 11px}.resume-contact{display:flex;gap:18px;flex-wrap:wrap;color:#b9c9df;font-size:13px;margin:18px 0}.resume-mark{display:grid;place-items:center;gap:12px;color:var(--cyan);font-size:11px;font-weight:900;letter-spacing:3px;text-align:center}.resume-monogram{width:140px;height:140px;border-radius:36px;display:grid;place-items:center;font-size:52px;font-weight:900;color:#071326;background:linear-gradient(135deg,var(--cyan),#7daaff);box-shadow:0 15px 40px rgba(85,221,245,.2)}
-.review-card{padding:30px}.review-card form{display:grid;gap:17px}.review-card label{display:grid;gap:8px;color:#dce8f8;font-size:14px;font-weight:700}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.review-card input,.review-card select,.review-card textarea{width:100%;font:inherit;color:var(--text);background:#09152a;border:1px solid #304969;border-radius:12px;padding:13px 14px;outline:none}.review-card input:focus,.review-card select:focus,.review-card textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(85,221,245,.1)}.review-card input::placeholder,.review-card textarea::placeholder{color:#71839e}.review-card textarea{resize:vertical;min-height:130px}.review-submit{border:0;cursor:pointer;font:inherit;width:max-content}.form-note{font-size:12px;color:#91a3bd;margin:0}.review-card select option{background:#0d1a30;color:white}
-@media(max-width:760px){.resume-card{grid-template-columns:1fr}.resume-mark{grid-row:1;grid-template-columns:auto auto;justify-content:start}.resume-monogram{width:76px;height:76px;border-radius:22px;font-size:30px}.form-grid{grid-template-columns:1fr}.review-card{padding:22px}}
-@media(max-width:760px){.hero-grid{grid-template-columns:1fr;text-align:center}.hero-copy{order:2}.profile-wrap{order:1}.lead,.sub{margin-left:auto;margin-right:auto}.actions{justify-content:center}.services,.projects{grid-template-columns:1fr 1fr}nav{gap:12px}}
-@media(max-width:520px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}nav{width:100%;justify-content:space-between;gap:8px}nav a{font-size:12px}.services,.projects{grid-template-columns:1fr}.hero{padding:42px 0}.profile-frame{width:190px}.hero-grid{gap:18px}h1{font-size:clamp(36px,10vw,48px)}section{padding:52px 0}.about-box{padding:22px 18px}}
-
-/* Responsive refinement: mobile-first layout fixes */
-html{scroll-padding-top:84px;overflow-x:hidden}
-body{overflow-x:hidden}
-img{max-width:100%}
-.wrap{width:min(1120px, calc(100% - 48px))}
-.nav{gap:18px}
-nav{align-items:center}
-.hero-grid{min-width:0}
-.hero-copy{min-width:0}
-h1{overflow-wrap:anywhere}
-.lead,.sub{overflow-wrap:break-word}
-.project,.service,.about-box,.review-card{min-width:0}
-.project-image{height:auto}
-.filters{max-width:100%}
-.filter{white-space:nowrap}
-.review-card form{min-width:0}
-.review-card input,.review-card select,.review-card textarea{min-width:0}
-@media(max-width:900px){
-  .wrap{width:min(100% - 40px,720px)}
-  .hero{padding:58px 0 50px}
-  .hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(210px,.85fr);gap:24px}
-  .profile-frame{width:min(100%,270px)}
-  .services,.projects{grid-template-columns:repeat(2,minmax(0,1fr))}
-  nav{gap:14px}
-}
-@media(max-width:640px){
-  html{scroll-padding-top:112px}
-  .wrap{width:calc(100% - 36px)}
-  header{position:sticky}
-  .nav{min-height:unset;padding:12px 0 10px;align-items:center;gap:9px}
-  .brand{font-size:19px;line-height:1.2}
-  nav{width:100%;display:flex;justify-content:flex-start;gap:8px;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;padding:2px 0 7px;scrollbar-width:none}
-  nav::-webkit-scrollbar{display:none}
-  nav a{flex:0 0 auto;font-size:12px;padding:6px 10px;border:1px solid rgba(85,221,245,.18);border-radius:20px;background:rgba(17,29,53,.72)}
-  .hero{padding:36px 0 42px}
-  .hero-grid{display:flex;flex-direction:column;gap:22px;text-align:center}
-  .profile-wrap{order:0;width:100%;justify-content:center}
-  .hero-copy{order:1;width:100%}
-  .profile-frame{width:min(52vw,205px);max-height:250px}
-  .profile-frame img{max-height:250px;width:100%;object-fit:contain}
-  .eyebrow{font-size:10px;letter-spacing:2px}
-  h1{font-size:clamp(34px,9vw,46px);line-height:1.08;letter-spacing:-1.2px;margin:10px 0 14px}
-  h1 span{display:inline}
-  .headline-ticker{max-width:100%;font-size:10px;letter-spacing:1.3px;margin:14px auto 0;padding:8px 0}
-  .lead{font-size:16px;line-height:1.5}
-  .sub{font-size:14px;line-height:1.65}
-  .actions{gap:9px;margin-top:20px}
-  .btn{padding:11px 16px;font-size:13px}
-  section{padding:48px 0}
-  .section-tag{font-size:10px;letter-spacing:2px}
-  .section-title{font-size:clamp(25px,7vw,33px);line-height:1.18}
-  .section-intro{font-size:14px;margin-bottom:24px}
-  .about-box{padding:21px 17px;font-size:14px;line-height:1.7;border-radius:17px}
-  .services,.projects{grid-template-columns:minmax(0,1fr);gap:14px}
-  .service{padding:19px}
-  .project{padding:10px;border-radius:16px}
-  .project-image{aspect-ratio:1.5/1}
-  .project-meta h3{font-size:18px}
-  .filters{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:2px 0 8px;margin:20px 0;scrollbar-width:none}
-  .filters::-webkit-scrollbar{display:none}
-  .filter{flex:0 0 auto;font-size:12px;padding:8px 13px}
-  .contact-links{gap:9px}
-  .contact-links a{font-size:13px;padding:9px 13px}
-  .resume-card,.review-card{padding:20px 16px;border-radius:18px}
-  .form-grid{grid-template-columns:minmax(0,1fr);gap:14px}
-  .review-card form{gap:14px}
-  .review-card label{font-size:13px}
-  .review-card input,.review-card select,.review-card textarea{font-size:16px;padding:12px}
-  .review-card textarea{min-height:115px}
-  .review-submit{width:100%}
-  footer{padding:22px 15px;font-size:12px}
-}
-@media(max-width:380px){
-  .wrap{width:calc(100% - 28px)}
-  .profile-frame{width:175px}
-  h1{font-size:33px}
-  .actions{flex-direction:column;align-items:stretch}
-  .btn{width:100%}
-}
-
+:root{--bg:#0b1220;--panel:#121d30;--panel2:#18263b;--text:#f8fafc;--muted:#aab7c9;--accent:#f7a928;--accent2:#ffcc68;--line:#29384e;--green:#25d366}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans Bengali",Arial,sans-serif}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#0b1220ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:21px;font-weight:900;letter-spacing:.2px}.brand span{color:var(--accent)}nav{display:flex;gap:24px;color:var(--muted);font-size:14px}nav a:hover{color:var(--accent)}.cartbtn,.primary,.secondary{border:0;border-radius:999px;padding:12px 18px;font-weight:800;cursor:pointer}.cartbtn,.primary{background:var(--accent);color:#1a1a1a}.cartbtn b{background:#111827;color:white;border-radius:50%;padding:2px 7px;margin-left:5px}.hero{padding:66px 0 54px;background:radial-gradient(ellipse at 80% 20%,#5a371b66,transparent 38%),linear-gradient(120deg,#101b2d,#0b1220)}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px}.eyebrow{display:inline-block;color:var(--accent2);background:#f7a9281c;border:1px solid #f7a92855;border-radius:30px;padding:7px 13px;font-size:12px;font-weight:800;letter-spacing:1px}.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.08;margin:18px 0}.hero h1 em{font-style:normal;color:var(--accent)}.hero p{color:var(--muted);line-height:1.8;max-width:520px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.secondary{background:transparent;border:1px solid #526078;color:white}.hero-art{min-height:330px;border-radius:28px;background:linear-gradient(145deg,#26384e,#101827);display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid #34445b}.hero-art:before,.hero-art:after{content:"";position:absolute;border-radius:50%;background:#f7a92822}.hero-art:before{width:300px;height:300px;right:-60px;top:-90px}.hero-art:after{width:220px;height:220px;left:-80px;bottom:-100px}.food-emoji{font-size:clamp(130px,22vw,220px);filter:drop-shadow(0 24px 18px #0008);z-index:1}.floating{position:absolute;z-index:2;background:#0b1220dd;border:1px solid #ffffff22;border-radius:15px;padding:12px 16px;font-size:13px}.float1{top:24px;left:22px}.float2{bottom:24px;right:22px}.stats{display:flex;gap:28px;margin-top:30px}.stats strong{display:block;font-size:21px}.stats small{color:var(--muted)}
+section{padding:66px 0}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font-size:clamp(28px,4vw,38px);margin:0 0 9px}.section-head p{color:var(--muted);margin:0}.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:25px 0 30px}.filter{background:var(--panel);color:var(--muted);border:1px solid var(--line);padding:9px 16px;border-radius:30px;cursor:pointer}.filter.active{background:var(--accent);color:#171717;border-color:var(--accent);font-weight:800}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.food-card{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.2s}.food-card:hover{transform:translateY(-4px);border-color:#8b6734}.food-img{height:170px;display:grid;place-items:center;font-size:86px;background:linear-gradient(135deg,#26374b,#172235)}.food-info{padding:17px}.food-info h3{margin:0 0 7px;font-size:18px}.food-info p{margin:0;color:var(--muted);font-size:13px;line-height:1.6;min-height:42px}.food-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:15px}.price{font-size:19px;font-weight:900;color:var(--accent2)}.add{border:0;background:var(--accent);border-radius:11px;padding:9px 13px;font-weight:900;cursor:pointer}
+.features{background:#101a2b}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{padding:22px;border:1px solid var(--line);background:var(--panel);border-radius:18px}.feature b{display:block;margin:10px 0 6px}.feature p{color:var(--muted);font-size:13px;line-height:1.6;margin:0}.feature i{font-style:normal;font-size:28px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.contact-card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}.contact-card p{color:var(--muted);line-height:1.7}.contact-card a{color:var(--accent2)}footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px;text-align:center}
+.modal-back{position:fixed;inset:0;background:#0009;z-index:40;display:none;align-items:center;justify-content:center;padding:16px}.modal-back.show{display:flex}.modal{width:min(560px,100%);max-height:90vh;overflow:auto;background:#111d30;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 20px 70px #0009}.modal-head{display:flex;justify-content:space-between;align-items:center}.close{background:transparent;border:0;color:white;font-size:26px;cursor:pointer}.cart-list{margin:15px 0}.cart-row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.qty{display:flex;align-items:center;gap:9px}.qty button{background:#26374b;color:white;border:0;border-radius:7px;width:26px;height:26px;cursor:pointer}.total{display:flex;justify-content:space-between;font-size:20px;font-weight:900;padding:12px 0}.formgrid{display:grid;gap:10px;margin-top:14px}.formgrid input,.formgrid textarea{width:100%;padding:12px 14px;border-radius:11px;border:1px solid var(--line);background:#0b1423;color:white}.formgrid textarea{min-height:75px;resize:vertical}.wa{width:100%;background:var(--green);color:#062b14;border:0;border-radius:12px;padding:14px;font-weight:900;cursor:pointer;margin-top:12px}.note{font-size:12px;color:var(--muted);line-height:1.5}
+@media(max-width:760px){.nav{height:64px}.nav nav{display:none}.hero{padding:42px 0}.hero-grid{grid-template-columns:1fr;gap:25px}.hero-art{min-height:245px}.stats{gap:18px}.menu-grid{grid-template-columns:repeat(2,1fr);gap:12px}.food-img{height:135px;font-size:68px}.food-info{padding:13px}.food-info h3{font-size:16px}.food-info p{font-size:12px}.add{padding:8px 10px}.feature-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}section{padding:48px 0}}
+@media(max-width:420px){.menu-grid{grid-template-columns:1fr}.food-img{height:160px}.hero h1{font-size:39px}.stats{justify-content:space-between}.brand{font-size:18px}.cartbtn{padding:10px 13px}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#home">SHAKIL<span>.</span></a><nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="#">SHAKIL <span>FOOD HOUSE.</span></a><nav><a href="#home">হোম</a><a href="#menu">মেনু</a><a href="#why">কেন আমরা</a><a href="#contact">যোগাযোগ</a></nav><button class="cartbtn" onclick="openCart()">কার্ট <b id="cartCount">0</b></button></div></header>
 <main>
-<section class="hero" id="home"><div class="wrap hero-grid">
-<div class="hero-copy"><div class="eyebrow">Creative mind · Visual storyteller</div>
-<h1>Hi, I'm <span>Shakil Ahmed</span></h1>
-<div class="headline-ticker" aria-label="Shakil Ahmed, Creative Designer"><span>SHAKIL AHMED&nbsp; ✦ &nbsp;CREATIVE DESIGNER&nbsp; ✦ &nbsp;BRAND IDENTITY&nbsp; ✦ &nbsp;VISUAL STORYTELLER&nbsp; ✦ &nbsp;</span></div>
-<p class="lead">I turn ideas into visuals that make people stop, look and remember.</p>
-<p class="sub">I'm a professional graphic designer passionate about thoughtful design, strong visual identities and creative details. Let's make your next idea stand out.</p>
-<div class="actions"><a class="btn" href="#portfolio">Explore My Work</a><a class="btn secondary" href="#contact">Let's Talk</a></div></div>
-<div class="profile-wrap"><div class="profile-frame"><img src="shakil-profile.png" alt="Shakil Ahmed profile photo"></div></div>
-</div></section>
-<section id="about"><div class="wrap"><div class="section-tag">A little about me</div><h2 class="section-title">Design with purpose. Create with passion.</h2><div class="about-box">Hello! I'm <strong>Shakil Ahmed</strong>, a Creative Designer. I believe great design is more than decoration — it communicates a message, builds trust and creates a memorable connection. I enjoy turning concepts into clean, engaging and meaningful visuals.</div></div></section>
-<section id="services"><div class="wrap"><div class="section-tag">What I do</div><h2 class="section-title">Creative Design Services</h2><p class="section-intro">A few design categories I work with. Explore the areas where ideas become visual experiences.</p>
-<div class="services">
-<div class="service"><div class="ico">✦</div><h3>Logo Design</h3><p>Distinctive marks that help a brand become recognizable.</p></div>
-<div class="service"><div class="ico">◈</div><h3>Brand Identity</h3><p>Consistent colors, typography and visual direction for brands.</p></div>
-<div class="service"><div class="ico">▧</div><h3>Social Media Design</h3><p>Eye-catching posts and promotional graphics for digital platforms.</p></div>
-<div class="service"><div class="ico">✎</div><h3>Vector Artwork</h3><p>Clean illustrations, icons and scalable vector visuals.</p></div>
-<div class="service"><div class="ico">▣</div><h3>Poster & Flyer</h3><p>Clear, engaging layouts that bring a message to life.</p></div>
-<div class="service"><div class="ico">⌘</div><h3>Digital Graphics</h3><p>Creative visual assets for websites and online projects.</p></div>
-</div></div></section>
-<section id="portfolio"><div class="wrap"><div class="section-tag">Selected design samples</div><h2 class="section-title">My Creative Gallery</h2><p class="section-intro">Explore sample concepts across food advertising, restaurant menus, social media campaigns and brand identity.</p>
-<div class="filters"><button class="filter active" data-filter="all">All Designs</button><button class="filter" data-filter="food">Food Ads</button><button class="filter" data-filter="menu">Menu Cards</button><button class="filter" data-filter="social">Social Ads</button><button class="filter" data-filter="brand">Branding</button></div>
-<div class="projects showcase">
-<article class="project" data-category="food"><img class="project-image" src="designs/burger-ad.svg" alt="Burger food advertisement sample"><div class="project-meta"><span>FOOD ADVERTISEMENT</span><h3>The Big Bite</h3><p>Bold fast-food promotional artwork · Demo</p></div></article>
-<article class="project" data-category="food"><img class="project-image" src="designs/coffee-promo.svg" alt="Coffee cafe promotion sample"><div class="project-meta"><span>CAFE PROMOTION</span><h3>Coffee Moments</h3><p>Warm premium cafe campaign · Demo</p></div></article>
-<article class="project" data-category="menu"><img class="project-image" src="designs/menu-card.svg" alt="Restaurant menu card sample"><div class="project-meta"><span>RESTAURANT MENU</span><h3>The Garden Menu</h3><p>Elegant food menu card layout · Demo</p></div></article>
-<article class="project" data-category="menu"><img class="project-image" src="designs/pizza-menu.svg" alt="Pizza menu design sample"><div class="project-meta"><span>FOOD MENU DESIGN</span><h3>Slice Heaven</h3><p>Modern pizza menu concept · Demo</p></div></article>
-<article class="project" data-category="social"><img class="project-image" src="designs/social-ad.svg" alt="Social media advertisement sample"><div class="project-meta"><span>SOCIAL MEDIA AD</span><h3>Make Noise</h3><p>High-impact digital campaign · Demo</p></div></article>
-<article class="project" data-category="brand"><img class="project-image" src="designs/brand-kit.svg" alt="Brand identity sample"><div class="project-meta"><span>BRAND IDENTITY</span><h3>NŌR Brand Kit</h3><p>Logo, color palette and typography · Demo</p></div></article>
-</div><p class="note">These are illustrative demo concepts, not client projects. Replace them with your original work when ready.</p></div></section>
-<section id="reviews"><div class="wrap"><div class="section-tag">Your feedback matters</div><h2 class="section-title">Leave a Review</h2><p class="section-intro">Have we worked together? Share your experience and let me know what you think.</p>
-<div class="review-card"><form action="https://formsubmit.co/shakilgfx04@gmail.com" method="POST"><input type="hidden" name="_subject" value="New Portfolio Website Review"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" style="display:none"><div class="form-grid"><label>Your name<input type="text" name="Name" placeholder="Enter your name" required maxlength="80"></label><label>Email (optional)<input type="email" name="Email" placeholder="you@example.com"></label></div><label>Rating<select name="Rating" required><option value="" disabled selected>Select a rating</option><option>★★★★★ - Excellent</option><option>★★★★☆ - Very good</option><option>★★★☆☆ - Good</option><option>★★☆☆☆ - Fair</option><option>★☆☆☆☆ - Needs improvement</option></select></label><label>Your comment<textarea name="Review" rows="5" placeholder="Write your feedback here..." required maxlength="1500"></textarea></label><button class="btn review-submit" type="submit">Submit Review ↗</button><p class="form-note">Your feedback will be sent privately to Shakil for review. Please don't include sensitive information.</p></form></div></div></section>
-<section class="contact" id="contact"><div class="wrap contact-card"><div class="section-tag">Have a project in mind?</div><h2 class="section-title">Let's create something memorable.</h2><p class="section-intro">Good design starts with a conversation. Tell me your idea, and let's turn it into something people remember.</p>
-<div class="contact-links"><a href="tel:+8801784892574">☎ +8801784892574</a><a href="https://wa.me/8801784892574" target="_blank" rel="noopener">WhatsApp Me</a><a href="mailto:shakilgfx04@gmail.com">✉ Email Me</a></div></div></section>
-</main>
-<footer>© 2026 Shakil Ahmed · Creative Designer · Designed with passion.</footer>
+<section class="hero" id="home"><div class="wrap hero-grid"><div><span class="eyebrow">FRESH • TASTY • MADE WITH LOVE</span><h1>প্রতিটি কামড়ে<br><em>আনন্দের স্বাদ!</em></h1><p>Shakil Food House-এ পাবেন মজাদার বার্গার, পিৎজা, স্যান্ডউইচ ও আরও অনেক কিছু। পছন্দের খাবার বেছে নিন, অর্ডার করুন সহজেই।</p><div class="hero-actions"><a class="primary" href="#menu">মেনু দেখুন</a><button class="secondary" onclick="openCart()">অর্ডার করুন</button></div><div class="stats"><div><strong>১০০%</strong><small>ফ্রেশ খাবার</small></div><div><strong>দ্রুত</strong><small>অর্ডার প্রসেস</small></div><div><strong>সুস্বাদু</strong><small>প্রতিটি আইটেম</small></div></div></div><div class="hero-art"><div class="floating float1">⭐ কাস্টমার ফেভারিট</div><div class="food-emoji">🍔</div><div class="floating float2">🔥 Fresh & Delicious</div></div></div></section>
+<section id="menu"><div class="wrap"><div class="section-head"><h2>আমাদের জনপ্রিয় মেনু</h2><p>আপনার পছন্দের খাবার বেছে নিন</p></div><div class="filters"><button class="filter active" data-filter="all">সব খাবার</button><button class="filter" data-filter="burger">বার্গার</button><button class="filter" data-filter="pizza">পিৎজা</button><button class="filter" data-filter="snack">স্ন্যাকস</button><button class="filter" data-filter="drink">ড্রিংকস</button></div><div class="menu-grid" id="menuGrid"></div></div></section>
+<section class="features" id="why"><div class="wrap"><div class="section-head"><h2>কেন Shakil Food House?</h2><p>আপনার সন্তুষ্টিই আমাদের অগ্রাধিকার</p></div><div class="feature-grid"><div class="feature"><i>🥬</i><b>ফ্রেশ উপকরণ</b><p>প্রতিটি খাবার যত্ন নিয়ে ভালো উপকরণে তৈরি করা হয়।</p></div><div class="feature"><i>⚡</i><b>সহজ অর্ডার</b><p>কার্টে খাবার যোগ করে WhatsApp-এ অর্ডার পাঠান।</p></div><div class="feature"><i>💵</i><b>ক্যাশ অন ডেলিভারি</b><p>খাবার হাতে পেয়ে পেমেন্ট করার সুবিধা।</p></div></div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><h2>যোগাযোগ ও অর্ডার</h2><p>আপনার অর্ডার বা প্রশ্নের জন্য যোগাযোগ করুন</p></div><div class="contact-grid"><div class="contact-card"><h3>Shakil Food House</h3><p>আপনার পছন্দের ফাস্ট ফুড এখন অর্ডার করুন। WhatsApp-এ অর্ডার পাঠাতে কার্ট ব্যবহার করুন।</p><p>📍 ঠিকানা: <b>এখানে রেস্টুরেন্টের ঠিকানা লিখুন</b></p><p>🕒 খোলার সময়: <b>প্রতিদিন — সময় যোগ করুন</b></p></div><div class="contact-card"><h3>অর্ডার করার নিয়ম</h3><p>১. মেনু থেকে খাবার বাছাই করুন।<br>২. কার্টে পরিমাণ ঠিক করুন।<br>৩. নাম, ফোন ও ডেলিভারি ঠিকানা লিখুন।<br>৪. WhatsApp-এ অর্ডার পাঠান।</p><p class="note">WhatsApp নম্বর সেটআপ না করা পর্যন্ত অর্ডার বাটন ডেমো নম্বর দেখাবে।</p></div></div></div></section>
+</main><footer><div class="wrap">© <span id="year"></span> Shakil Food House. All rights reserved.</div></footer>
+<div class="modal-back" id="cartModal" onclick="if(event.target===this)closeCart()"><div class="modal"><div class="modal-head"><h2>আপনার অর্ডার</h2><button class="close" onclick="closeCart()">×</button></div><div id="cartItems" class="cart-list"></div><div class="total"><span>মোট</span><span id="cartTotal">৳০</span></div><div class="formgrid"><input id="customerName" placeholder="আপনার নাম"><input id="customerPhone" placeholder="মোবাইল নম্বর"><textarea id="customerAddress" placeholder="সম্পূর্ণ ডেলিভারি ঠিকানা"></textarea><textarea id="customerNote" placeholder="বিশেষ নির্দেশনা (ঐচ্ছিক)"></textarea></div><button class="wa" onclick="sendOrder()">WhatsApp-এ অর্ডার পাঠান</button><p class="note">ক্যাশ অন ডেলিভারি: অর্ডার নিশ্চিত হলে ডেলিভারির সময় নগদ পেমেন্ট করুন। ডেলিভারি চার্জ থাকলে রেস্টুরেন্ট থেকে নিশ্চিত করা হবে।</p></div></div>
 <script>
-document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{
- document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
- button.classList.add('active');
- const category=button.dataset.filter;
- document.querySelectorAll('.project').forEach(card=>{
-  card.style.display=(category==='all'||card.dataset.category===category)?'block':'none';
- });
-}));
-</script>
-</body></html>
+const products=[
+{id:1,name:"Classic Beef Burger",desc:"জুসি বিফ প্যাটি, চিজ, ফ্রেশ লেটুস ও স্পেশাল সস।",price:250,cat:"burger",emoji:"🍔"},
+{id:2,name:"Crispy Chicken Burger",desc:"ক্রিসপি চিকেন, লেটুস ও ক্রিমি মেয়োনিজ।",price:220,cat:"burger",emoji:"🍔"},
+{id:3,name:"Double Cheese Burger",desc:"ডাবল প্যাটি ও এক্সট্রা চিজের দারুণ স্বাদ।",price:320,cat:"burger",emoji:"🍔"},
+{id:4,name:"Chicken Pizza",desc:"চিকেন, চিজ, ক্যাপসিকাম ও স্পেশাল টপিংস।",price:450,cat:"pizza",emoji:"🍕"},
+{id:5,name:"Margherita Pizza",desc:"মেল্টেড চিজ, টমেটো ও হার্বস।",price:380,cat:"pizza",emoji:"🍕"},
+{id:6,name:"French Fries",desc:"গোল্ডেন ক্রিসপি ফ্রেঞ্চ ফ্রাই।",price:120,cat:"snack",emoji:"🍟"},
+{id:7,name:"Chicken Sandwich",desc:"গ্রিলড চিকেন ও ফ্রেশ ভেজিটেবল স্যান্ডউইচ।",price:180,cat:"snack",emoji:"🥪"},
+{id:8,name:"Chicken Nuggets",desc:"ক্রিসপি নাগেটস, সাথে ডিপিং সস।",price:200,cat:"snack",emoji:"🍗"},
+{id:9,name:"Cold Coffee",desc:"ঠান্ডা ও ক্রিমি কফি।",price:150,cat:"drink",emoji:"🥤"}
+];
+const cart={};const money=n=>"৳"+Number(n).toLocaleString("bn-BD");
+function renderMenu(filter="all"){document.getElementById("menuGrid").innerHTML=products.filter(p=>filter==="all"||p.cat===filter).map(p=>`<article class="food-card"><div class="food-img">${p.emoji}</div><div class="food-info"><h3>${p.name}</h3><p>${p.desc}</p><div class="food-bottom"><span class="price">${money(p.price)}</span><button class="add" onclick="addItem(${p.id})">+ যোগ করুন</button></div></div></article>`).join("")}
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");renderMenu(b.dataset.filter)}));
+function addItem(id){cart[id]=(cart[id]||0)+1;updateCart()}
+function changeQty(id,d){cart[id]+=d;if(cart[id]<=0)delete cart[id];updateCart()}
+function updateCart(){let count=Object.values(cart).reduce((a,b)=>a+b,0),total=0;document.getElementById("cartCount").textContent=count;let rows=Object.entries(cart).map(([id,q])=>{let p=products.find(x=>x.id==id);total+=p.price*q;return `<div class="cart-row"><div><b>${p.name}</b><br><small>${money(p.price)} × ${q}</small></div><div class="qty"><button onclick="changeQty(${id},-1)">−</button>${q}<button onclick="changeQty(${id},1)">+</button></div></div>`}).join("");document.getElementById("cartItems").innerHTML=rows||'<p class="note">আপনার কার্ট এখন খালি। মেনু থেকে খাবার যোগ করুন।</p>';document.getElementById("cartTotal").textContent=money(total)}
+function openCart(){document.getElementById("cartModal").classList.add("show");updateCart()}function closeCart(){document.getElementById("cartModal").classList.remove("show")}
+function sendOrder(){if(!Object.keys(cart).length){alert("প্রথমে মেনু থেকে খাবার যোগ করুন।");return}let name=document.getElementById("customerName").value.trim(),phone=document.getElementById("customerPhone").value.trim(),address=document.getElementById("customerAddress").value.trim(),note=document.getElementById("customerNote").value.trim();if(!name||!phone||!address){alert("নাম, ফোন নম্বর ও ঠিকানা লিখুন।");return}let lines=Object.entries(cart).map(([id,q])=>{let p=products.find(x=>x.id==id);return `${p.name} × ${q} = ${money(p.price*q)}`});let total=Object.entries(cart).reduce((s,[id,q])=>s+products.find(p=>p.id==id).price*q,0);let msg=`নতুন অর্ডার — Shakil Food House%0A%0Aনাম: ${encodeURIComponent(name)}%0Aফোন: ${encodeURIComponent(phone)}%0Aঠিকানা: ${encodeURIComponent(address)}%0A%0A${encodeURIComponent(lines.join("\n"))}%0A%0Aমোট: ${encodeURIComponent(money(total))}%0APayment: Cash on Delivery%0Aনোট: ${encodeURIComponent(note||"নেই")}`;const whatsappNumber="8801XXXXXXXXX";if(whatsappNumber.includes("X")){alert("WhatsApp নম্বর এখনো সেট করা হয়নি। index.html ফাইলে 8801XXXXXXXXX জায়গায় আপনার WhatsApp নম্বর বসান।");return}window.open(`https://wa.me/${whatsappNumber}?text=${msg}`,"_blank")}
+document.getElementById("year").textContent=new Date().getFullYear();renderMenu();updateCart();
+</script></body></html>
