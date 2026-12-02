@@ -2,509 +2,244 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-6">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Shakil Ahmed — Creative Graphic Designer.">
-<meta name="theme-color" content="#080f20">
+<meta name="theme-color" content="#071525">
 <title>Shakil Ahmed | Creative Designer</title>
+<meta name="description" content="Shakil Ahmed - Creative Designer, Graphic Designer and Visual Artist.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --bg:#080f20;
-  --panel:#111d35;
-  --cyan:#55ddf5;
-  --blue:#398cff;
-  --text:#f5f8ff;
-  --muted:#aab8cf;
-  --line:#263b59;
+:root{
+  --bg:#071525;
+  --bg2:#0b1d31;
+  --card:#10263d;
+  --cyan:#00d9ff;
+  --blue:#168cff;
+  --white:#f4f9ff;
+  --muted:#a9bbce;
+  --border:rgba(255,255,255,.10);
 }
-
-* { box-sizing:border-box; }
-html { scroll-behavior:smooth; scroll-padding-top:90px; }
-body {
-  margin:0;
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{
+  font-family:'Poppins',sans-serif;
   background:var(--bg);
-  color:var(--text);
-  font-family:Arial,sans-serif;
-  line-height:1.6;
+  color:var(--white);
   overflow-x:hidden;
+  line-height:1.7;
 }
-img { max-width:100%; }
-a { color:inherit; text-decoration:none; }
-button { font:inherit; }
-.wrap { width:min(1120px,92%); margin:auto; }
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+.container{width:min(1150px,90%);margin:auto}
+section{padding:90px 0}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title h2{font-size:clamp(28px,4vw,40px);font-weight:800}
+.section-title h2 span,.gradient{
+  background:linear-gradient(90deg,var(--cyan),var(--blue));
+  -webkit-background-clip:text;background-clip:text;color:transparent
+}
+.section-title p{color:var(--muted);margin-top:8px}
+header{
+  position:sticky;top:0;z-index:1000;
+  background:rgba(7,21,37,.94);
+  backdrop-filter:blur(15px);
+  border-bottom:1px solid var(--border)
+}
+.navbar{
+  min-height:75px;display:flex;align-items:center;
+  justify-content:space-between;gap:20px
+}
+.logo{font-size:24px;font-weight:800;white-space:nowrap}
+.logo span{color:var(--cyan)}
+.nav-links{display:flex;align-items:center;gap:25px;list-style:none}
+.nav-links a{font-size:13px;color:var(--muted);transition:.3s}
+.nav-links a:hover{color:var(--cyan)}
+.menu-btn{
+  display:none;background:transparent;color:white;
+  border:1px solid var(--border);padding:8px 12px;
+  border-radius:8px;font-size:22px;cursor:pointer
+}
+.hero{padding:90px 0 80px;min-height:610px;display:flex;align-items:center}
+.hero-grid{
+  display:grid;grid-template-columns:1.2fr .8fr;
+  gap:55px;align-items:center
+}
+.tag{
+  display:inline-block;padding:7px 15px;border-radius:30px;
+  border:1px solid rgba(0,217,255,.35);
+  color:var(--cyan);font-size:12px;margin-bottom:20px
+}
+.hero h1{font-size:clamp(35px,5vw,62px);line-height:1.2;font-weight:800}
+.hero h1 span{color:var(--cyan)}
+.hero h3{font-size:clamp(18px,2.5vw,25px);margin:16px 0;color:#d8e8f8}
+.hero p{color:var(--muted);max-width:580px;font-size:15px}
+.hero-buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:12px 23px;border-radius:8px;font-size:14px;
+  font-weight:600;transition:.3s;border:1px solid var(--cyan)
+}
+.btn-primary{background:linear-gradient(90deg,var(--cyan),var(--blue));color:#061525}
+.btn-outline{color:var(--cyan)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 25px rgba(0,217,255,.2)}
+.profile-wrap{display:flex;justify-content:center;align-items:center}
+.profile-photo{
+  width:min(330px,75vw);aspect-ratio:1/1;object-fit:cover;
+  object-position:center;border-radius:50%;
+  border:3px solid var(--cyan);
+  box-shadow:0 0 35px rgba(0,217,255,.22)
+}
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:35px;align-items:center
+}
+.about-card,.service-card,.team-card,.review-card,.portfolio-card{
+  background:linear-gradient(145deg,#10263d,#0b1d30);
+  border:1px solid var(--border);border-radius:16px;
+  padding:25px;transition:.3s
+}
+.about-card:hover,.service-card:hover,.team-card:hover,.portfolio-card:hover{
+  transform:translateY(-5px);border-color:rgba(0,217,255,.5)
+}
+.about-card p{color:var(--muted);font-size:14px;margin-top:12px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.skill{
+  background:rgba(0,217,255,.09);color:var(--cyan);
+  border:1px solid rgba(0,217,255,.2);
+  padding:7px 13px;border-radius:20px;font-size:12px
+}
+.services-grid,.team-grid,.reviews-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px
+}
+.service-icon{font-size:32px;margin-bottom:12px}
+.service-card h3,.team-card h3{font-size:18px;margin-bottom:8px}
+.service-card p,.team-card p{color:var(--muted);font-size:13px}
+.portfolio-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px
+}
+.portfolio-card{padding:0;overflow:hidden}
+.portfolio-art{
+  min-height:190px;display:flex;align-items:center;
+  justify-content:center;text-align:center;padding:20px;
+  background:linear-gradient(135deg,#063b55,#1769a0,#111d3b);
+  color:white;font-size:24px;font-weight:800
+}
+.portfolio-art.alt1{background:linear-gradient(135deg,#40225d,#a02d73,#e26b80)}
+.portfolio-art.alt2{background:linear-gradient(135deg,#163e35,#168b75,#b3c85a)}
+.portfolio-art.alt3{background:linear-gradient(135deg,#432c1d,#bd7130,#e6bd6d)}
+.portfolio-info{padding:18px}
+.portfolio-info h3{font-size:16px}
+.portfolio-info p{font-size:12px;color:var(--muted);margin-top:5px}
+.team-card{text-align:center}
+.team-avatar{
+  width:85px;height:85px;margin:0 auto 15px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--cyan),var(--blue));
+  color:#071525;font-size:25px;font-weight:800
+}
+.team-role{color:var(--cyan)!important;margin-bottom:12px}
+.team-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:16px}
+.team-links a{
+  border:1px solid var(--border);padding:7px 12px;
+  border-radius:7px;font-size:11px;color:var(--cyan)
+}
+.review-form{
+  max-width:650px;margin:0 auto 35px;
+  background:var(--card);border:1px solid var(--border);
+  padding:25px;border-radius:15px
+}
+.review-form h3{margin-bottom:15px}
+.field{margin-bottom:14px}
+.field input,.field textarea,.field select{
+  width:100%;padding:13px 14px;border-radius:8px;
+  border:1px solid var(--border);background:#071525;
+  color:white;outline:none;font:inherit;font-size:13px
+}
+.field input:focus,.field textarea:focus{border-color:var(--cyan)}
+.field textarea{min-height:110px;resize:vertical}
+.review-form button{
+  width:100%;border:0;cursor:pointer;
+  background:linear-gradient(90deg,var(--cyan),var(--blue));
+  padding:13px;border-radius:8px;color:#061525;font-weight:700
+}
+.review-card p{font-size:13px;color:var(--muted)}
+.review-card h4{margin-bottom:8px}
+.stars{color:#ffc94a;margin-bottom:8px}
+.example-label{font-size:10px;color:var(--cyan);margin-top:12px}
+.contact-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:18px
+}
+.contact-card{
+  background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:22px;text-align:center
+}
+.contact-card h3{font-size:16px;margin-bottom:6px}
+.contact-card p{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.contact-card a{color:var(--cyan);font-size:13px;overflow-wrap:anywhere}
+footer{
+  border-top:1px solid var(--border);padding:25px 0;
+  text-align:center;color:var(--muted);font-size:12px
+}
+.chat-float{
+  position:fixed;right:20px;bottom:20px;z-index:999;
+  width:58px;height:58px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:#20c96b;color:white;font-size:27px;
+  box-shadow:0 5px 25px rgba(0,0,0,.35)
+}
+.ticker{
+  overflow:hidden;border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+  padding:13px 0;color:var(--cyan);white-space:nowrap;
+  font-size:13px;font-weight:600
+}
+.ticker span{display:inline-block;padding-left:100%;animation:scroll 22s linear infinite}
+@keyframes scroll{to{transform:translateX(-100%)}}
 
-header {
-  position:sticky;
-  top:0;
-  z-index:20;
-  background:rgba(8,15,32,.95);
-  backdrop-filter:blur(12px);
-  border-bottom:1px solid #233451;
+@media(max-width:900px){
+  .nav-links{gap:14px}
+  .nav-links a{font-size:12px}
+  .hero-grid{gap:25px}
+  .services-grid,.team-grid,.reviews-grid,.portfolio-grid{grid-template-columns:repeat(2,1fr)}
 }
-.nav {
-  min-height:74px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-.brand {
-  font-weight:900;
-  letter-spacing:1px;
-  font-size:20px;
-}
-.brand span { color:var(--cyan); }
-.nav-top { display:flex; align-items:center; justify-content:space-between; }
-nav { display:flex; align-items:center; gap:20px; }
-nav a { font-size:14px; color:var(--muted); }
-nav a:hover { color:var(--cyan); }
-.menu-toggle {
-  display:none;
-  background:var(--panel);
-  color:white;
-  border:1px solid #385574;
-  border-radius:10px;
-  padding:8px 12px;
-}
-
-.hero {
-  padding:76px 0 65px;
-  background:radial-gradient(ellipse at 80% 20%,#153d63 0,transparent 42%),linear-gradient(130deg,#0b1730,#080f20 70%);
-}
-.hero-grid {
-  display:grid;
-  grid-template-columns:1.25fr .75fr;
-  align-items:center;
-  gap:34px;
-}
-.eyebrow {
-  color:var(--cyan);
-  font-size:13px;
-  font-weight:800;
-  letter-spacing:3px;
-  text-transform:uppercase;
-}
-h1 {
-  font-size:clamp(42px,6vw,70px);
-  line-height:1.08;
-  margin:14px 0 18px;
-  letter-spacing:-2px;
-}
-h1 span {
-  color:var(--cyan);
-  background:linear-gradient(90deg,#55ddf5,#fff,#55ddf5);
-  background-size:220% auto;
-  background-clip:text;
-  -webkit-background-clip:text;
-  -webkit-text-fill-color:transparent;
-  animation:nameGlow 3s linear infinite;
-}
-@keyframes nameGlow {
-  to { background-position:220% center; }
-}
-.headline-ticker {
-  margin-top:18px;
-  max-width:560px;
-  overflow:hidden;
-  border-block:1px solid rgba(85,221,245,.25);
-  padding:9px 0;
-  color:var(--cyan);
-  font-size:13px;
-  font-weight:800;
-  letter-spacing:2px;
-  white-space:nowrap;
-}
-.headline-ticker span {
-  display:inline-block;
-  padding-left:100%;
-  animation:tickerMove 16s linear infinite;
-}
-@keyframes tickerMove {
-  to { transform:translateX(-100%); }
-}
-.lead { font-size:18px; color:#d0d9e8; }
-.sub { color:var(--muted); }
-.actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:26px; }
-.btn {
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  padding:12px 21px;
-  border-radius:30px;
-  font-weight:800;
-  background:linear-gradient(100deg,var(--cyan),#7daaff);
-  color:#071326;
-}
-.btn.secondary {
-  background:transparent;
-  border:1px solid #456181;
-  color:white;
-}
-.profile-wrap { display:flex; justify-content:center; }
-.profile-frame { width:min(315px,100%); margin:0; }
-.profile-frame img {
-  width:100%;
-  height:auto;
-  max-height:455px;
-  object-fit:contain;
-  display:block;
-  filter:drop-shadow(0 18px 28px rgba(0,0,0,.28));
-}
-
-section { padding:76px 0; }
-.section-tag {
-  text-align:center;
-  color:var(--cyan);
-  font-size:12px;
-  font-weight:800;
-  letter-spacing:3px;
-  text-transform:uppercase;
-}
-.section-title {
-  text-align:center;
-  font-size:clamp(30px,4vw,42px);
-  margin:7px 0 12px;
-}
-.section-intro {
-  text-align:center;
-  color:var(--muted);
-  max-width:690px;
-  margin:0 auto 34px;
-}
-.about-box {
-  max-width:850px;
-  margin:auto;
-  background:linear-gradient(135deg,var(--panel),#0e1a30);
-  border:1px solid #263d5d;
-  padding:30px;
-  border-radius:22px;
-  color:#d4deed;
-  text-align:center;
-}
-.about-box strong { color:var(--cyan); }
-
-.services {
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:18px;
-}
-.service,.project {
-  min-width:0;
-  background:var(--panel);
-  border:1px solid var(--line);
-  border-radius:18px;
-  padding:22px;
-  transition:.2s;
-}
-.service:hover,.project:hover {
-  transform:translateY(-5px);
-  border-color:var(--cyan);
-}
-.service .ico { font-size:30px; }
-.service h3,.project h3 { margin:10px 0 5px; }
-.service p,.project p { color:var(--muted); font-size:14px; margin:0; }
-
-.filters {
-  display:flex;
-  justify-content:center;
-  gap:10px;
-  flex-wrap:wrap;
-  margin:25px 0;
-}
-.filter {
-  border:1px solid #365171;
-  background:transparent;
-  color:var(--muted);
-  border-radius:25px;
-  padding:9px 16px;
-  cursor:pointer;
-}
-.filter.active,.filter:hover {
-  background:var(--cyan);
-  color:#071326;
-  border-color:var(--cyan);
-}
-.projects {
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:18px;
-}
-.art {
-  height:155px;
-  border-radius:13px;
-  display:grid;
-  place-items:center;
-  font-size:clamp(28px,4vw,46px);
-  font-weight:900;
-  letter-spacing:2px;
-  margin-bottom:15px;
-  overflow:hidden;
-}
-.art.a { background:linear-gradient(135deg,#213d75,#55ddf5); color:#071326; }
-.art.b { background:linear-gradient(135deg,#6d3b98,#f3a6cf); }
-.art.c { background:linear-gradient(135deg,#f1b65d,#e96b53); color:#27152a; }
-.art.d { background:linear-gradient(135deg,#193d46,#5ed7b0); }
-.art.e { background:linear-gradient(135deg,#292b55,#9c9fff); }
-.art.f { background:linear-gradient(135deg,#35465f,#a9c5e9); }
-.note { text-align:center; color:var(--muted); font-size:12px; margin-top:18px; }
-
-/* OUR CREATIVE TEAM */
-.team-section {
-  background:linear-gradient(180deg,rgba(17,29,53,.28),transparent 70%);
-}
-.team-grid {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:20px;
-  max-width:900px;
-  margin:30px auto 0;
-}
-.team-card {
-  background:linear-gradient(145deg,#142440,#0d192d);
-  border:1px solid #2b4567;
-  border-radius:22px;
-  padding:26px;
-  box-shadow:0 14px 34px rgba(0,0,0,.16);
-  transition:.22s;
-}
-.team-card:hover {
-  transform:translateY(-5px);
-  border-color:var(--cyan);
-}
-.team-top {
-  display:flex;
-  align-items:center;
-  gap:16px;
-  margin-bottom:18px;
-}
-.team-avatar {
-  width:76px;
-  height:76px;
-  flex-shrink:0;
-  border-radius:20px;
-  display:grid;
-  place-items:center;
-  background:linear-gradient(135deg,#55ddf5,#398cff);
-  color:#071326;
-  font-size:25px;
-  font-weight:900;
-}
-.team-card:nth-child(2) .team-avatar {
-  background:linear-gradient(135deg,#a9a0ff,#55ddf5);
-}
-.team-role {
-  color:var(--cyan);
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:1.5px;
-  text-transform:uppercase;
-}
-.team-name { font-size:22px; margin:4px 0 0; }
-.team-expertise {
-  color:var(--muted);
-  font-size:14px;
-  margin:0 0 18px;
-}
-.team-details {
-  display:grid;
-  gap:9px;
-  margin-bottom:20px;
-}
-.team-detail {
-  display:flex;
-  gap:9px;
-  color:#dce6f5;
-  font-size:13px;
-  overflow-wrap:anywhere;
-}
-.detail-icon { color:var(--cyan); }
-.team-actions { display:flex; gap:9px; flex-wrap:wrap; }
-.team-btn {
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  flex:1 1 120px;
-  min-height:42px;
-  padding:10px 12px;
-  border-radius:12px;
-  font-size:13px;
-  font-weight:800;
-  background:#20b968;
-  color:#062414;
-}
-.team-btn.email {
-  background:transparent;
-  border:1px solid #456181;
-  color:#eaf4ff;
-}
-
-/* REVIEWS */
-.reviews-section {
-  background:radial-gradient(ellipse at 15% 10%,rgba(21,61,99,.35),transparent 48%);
-}
-.review-grid {
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:16px;
-  margin:28px 0 34px;
-}
-.review-card {
-  background:linear-gradient(145deg,var(--panel),#0d192d);
-  border:1px solid var(--line);
-  border-radius:18px;
-  padding:22px;
-}
-.review-stars { color:#ffd166; letter-spacing:3px; font-size:18px; }
-.review-card blockquote { margin:12px 0; color:#dce6f5; font-size:15px; }
-.review-author { color:var(--cyan); font-weight:800; font-size:14px; }
-.review-kind { color:var(--muted); font-size:11px; }
-.review-form {
-  max-width:760px;
-  margin:auto;
-  background:var(--panel);
-  border:1px solid var(--line);
-  border-radius:20px;
-  padding:25px;
-}
-.review-form h3 { text-align:center; margin:0 0 6px; font-size:24px; }
-.review-form>p { text-align:center; color:var(--muted); font-size:13px; }
-.form-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:14px;
-}
-.field { display:flex; flex-direction:column; gap:7px; }
-.field.full { grid-column:1/-1; }
-.field label { font-size:13px; color:#dce6f5; font-weight:700; }
-.field input,.field select,.field textarea {
-  width:100%;
-  border:1px solid #385574;
-  border-radius:11px;
-  background:#0b162a;
-  color:var(--text);
-  padding:12px 13px;
-  font:inherit;
-  font-size:14px;
-}
-.field textarea { min-height:120px; resize:vertical; }
-.review-submit {
-  margin-top:16px;
-  border:0;
-  cursor:pointer;
-  width:100%;
-}
-.form-note {
-  font-size:11px!important;
-  color:var(--muted);
-  text-align:center;
-}
-
-/* WHATSAPP LIVE CHAT */
-.chat-float {
-  position:fixed;
-  right:18px;
-  bottom:18px;
-  z-index:30;
-  display:flex;
-  align-items:center;
-  gap:9px;
-  background:#20c66a;
-  color:#062414;
-  font-weight:900;
-  padding:12px 17px;
-  border-radius:999px;
-  box-shadow:0 10px 28px rgba(0,0,0,.35);
-}
-.chat-icon { font-size:21px; }
-
-/* CONTACT */
-.contact {
-  background:linear-gradient(135deg,#102644,#10182c);
-  border-block:1px solid var(--line);
-}
-.contact-card { text-align:center; max-width:760px; margin:auto; }
-.contact-links {
-  display:flex;
-  justify-content:center;
-  gap:12px;
-  flex-wrap:wrap;
-  margin-top:25px;
-}
-.contact-links a {
-  border:1px solid #385574;
-  border-radius:25px;
-  padding:10px 17px;
-  color:#dceaff;
-}
-footer {
-  text-align:center;
-  padding:25px;
-  color:#8495ae;
-  font-size:13px;
-}
-
-/* TABLET */
-@media(max-width:800px) {
-  .hero-grid { grid-template-columns:1fr  .8fr; gap:22px; }
-  .services,.projects { grid-template-columns:repeat(2,minmax(0,1fr)); }
-  .review-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
-}
-
-/* MOBILE */
-@media(max-width:620px) {
-  html { scroll-padding-top:75px; }
-  .nav { min-height:66px; position:relative; display:block; padding:12px 0; }
-  .nav-top { width:100%; }
-  .menu-toggle { display:inline-flex; }
-  .nav nav {
-    display:none;
-    position:absolute;
-    top:100%;
-    left:0;
-    right:0;
-    width:100%;
-    padding:14px;
-    background:#0d1930;
-    border:1px solid #263b59;
-    border-radius:0 0 14px 14px;
-    flex-direction:column;
-    align-items:stretch;
-    gap:0;
+@media(max-width:700px){
+  section{padding:65px 0}
+  .navbar{min-height:65px}
+  .menu-btn{display:block}
+  .nav-links{
+    display:none;position:absolute;top:65px;left:0;width:100%;
+    background:#091a2c;padding:18px 5%;
+    flex-direction:column;align-items:stretch;gap:0;
+    border-bottom:1px solid var(--border)
   }
-  .nav nav.open { display:flex; }
-  .nav nav a { padding:11px 8px; border-bottom:1px solid #263b59; }
-  .hero { padding:38px 0 48px; }
-  .hero-grid { grid-template-columns:1fr; text-align:center; gap:20px; }
-  .profile-wrap { order:1; }
-  .hero-copy { order:2; }
-  .profile-frame { width:min(190px,52vw); }
-  h1 { font-size:clamp(35px,9.5vw,48px); letter-spacing:-1px; }
-  .headline-ticker { margin:15px auto; font-size:11px; }
-  .lead { font-size:16px; }
-  .sub { font-size:14px; }
-  .actions { justify-content:center; }
-  section { padding:54px 0; }
-  .section-title { font-size:clamp(27px,7vw,34px); }
-  .section-intro { font-size:14px; }
-  .about-box { padding:22px 18px; font-size:14px; }
-  .services,.projects,.team-grid,.review-grid { grid-template-columns:1fr; }
-  .service,.project,.team-card { padding:20px; }
-  .art { height:165px; }
-  .filters { gap:8px; }
-  .filter { padding:8px 13px; font-size:13px; }
-  .form-grid { grid-template-columns:1fr; }
-  .field.full { grid-column:auto; }
-  .review-form { padding:20px 16px; }
-  .contact-links { flex-direction:column; align-items:stretch; }
-  .chat-float { right:12px; bottom:12px; padding:11px 14px; font-size:13px; }
+  .nav-links.show{display:flex}
+  .nav-links li a{display:block;padding:11px 5px;font-size:14px}
+  .hero{padding:55px 0 65px;min-height:auto}
+  .hero-grid{grid-template-columns:1fr;text-align:center}
+  .hero-content{order:2}
+  .profile-wrap{order:1}
+  .profile-photo{width:205px}
+  .hero p{margin:auto}
+  .hero-buttons{justify-content:center}
+  .about-grid{grid-template-columns:1fr}
+  .services-grid,.team-grid,.reviews-grid,.portfolio-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .section-title{margin-bottom:30px}
+  .section-title h2{font-size:29px}
+  .about-card,.service-card,.team-card,.review-card{padding:21px}
 }
-@media(prefers-reduced-motion:reduce) {
-  *,*::before,*::after {
-    scroll-behavior:auto!important;
-    animation:none!important;
-    transition:none!important;
-  }
+@media(min-width:701px) and (max-width:950px){
+  .hero h1{font-size:45px}
+  .profile-photo{width:260px}
+}
+@media(max-width:380px){
+  .container{width:92%}
+  .hero h1{font-size:32px}
+  .profile-photo{width:180px}
+  .btn{padding:11px 16px;font-size:12px}
 }
 </style>
 </head>
@@ -512,276 +247,289 @@ footer {
 <body>
 
 <header>
-<div class="wrap nav">
-  <div class="nav-top">
-    <a class="brand" href="#home">SHAKIL<span>.</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false">
-      ☰ <span class="menu-label">Menu</span>
-    </button>
+  <div class="container navbar">
+    <a class="logo" href="#home">SHAKIL<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#team">Our Team</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
   </div>
-  <nav id="main-nav">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#portfolio">Portfolio</a>
-    <a href="#team">Our Team</a>
-    <a href="#reviews">Reviews</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</div>
 </header>
 
 <main>
-
-<!-- HOME -->
 <section class="hero" id="home">
-<div class="wrap hero-grid">
-  <div class="hero-copy">
-    <div class="eyebrow">Creative mind · Visual storyteller</div>
-    <h1>Hi, I'm <span>Shakil Ahmed</span></h1>
-    <div class="headline-ticker">
-      <span>SHAKIL AHMED ✦ CREATIVE DESIGNER ✦ BRAND IDENTITY ✦ VISUAL STORYTELLER ✦</span>
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <span class="tag">WELCOME TO MY CREATIVE WORLD</span>
+      <h1>Hi, I'm <span>Shakil Ahmed</span></h1>
+      <h3>Creative Designer & Graphic Designer</h3>
+      <p>I create modern, creative and eye-catching designs that help brands and people express their ideas beautifully.</p>
+      <div class="hero-buttons">
+        <a href="#portfolio" class="btn btn-primary">Explore My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
     </div>
-    <p class="lead">I turn ideas into visuals that make people stop, look and remember.</p>
-    <p class="sub">I'm a professional graphic designer passionate about thoughtful design, strong visual identities and creative details. Let's make your next idea stand out.</p>
-    <div class="actions">
-      <a class="btn" href="#portfolio">Explore My Work</a>
-      <a class="btn secondary" href="#contact">Let's Talk</a>
+    <div class="profile-wrap">
+      <img class="profile-photo" src="shakil-profile.png" alt="Shakil Ahmed profile photo">
     </div>
   </div>
-  <div class="profile-wrap">
-    <figure class="profile-frame">
-      <img src="shakil-profile.png" alt="Shakil Ahmed profile photo">
-    </figure>
-  </div>
-</div>
 </section>
 
-<!-- ABOUT -->
+<div class="ticker">
+  <span>CREATIVE DESIGNER ✦ GRAPHIC DESIGN ✦ POSTER DESIGN ✦ BRANDING ✦ VISUAL ART ✦ CREATIVE IDEAS ✦</span>
+</div>
+
 <section id="about">
-<div class="wrap">
-  <div class="section-tag">A little about me</div>
-  <h2 class="section-title">Design with purpose. Create with passion.</h2>
-  <div class="about-box">
-    Hello! I'm <strong>Shakil Ahmed</strong>, a Creative Designer. I believe great design is more than decoration — it communicates a message, builds trust and creates a memorable connection. I enjoy turning concepts into clean, engaging and meaningful visuals.
+  <div class="container">
+    <div class="section-title">
+      <h2>About <span>Me</span></h2>
+      <p>A little introduction about my creative journey</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-card">
+        <h3 class="gradient">Who I Am</h3>
+        <p>I'm Shakil Ahmed, a creative designer passionate about visual design, modern graphics and creative ideas. I enjoy creating designs that look professional, clean and memorable.</p>
+        <p>My goal is to turn ideas into attractive visual experiences.</p>
+      </div>
+      <div class="about-card">
+        <h3 class="gradient">My Skills</h3>
+        <div class="skills">
+          <span class="skill">Graphic Design</span>
+          <span class="skill">Poster Design</span>
+          <span class="skill">Social Media Design</span>
+          <span class="skill">Creative Design</span>
+          <span class="skill">Photo Editing</span>
+          <span class="skill">Visual Branding</span>
+        </div>
+      </div>
+    </div>
   </div>
-</div>
 </section>
 
-<!-- SERVICES -->
 <section id="services">
-<div class="wrap">
-  <div class="section-tag">What I do</div>
-  <h2 class="section-title">Creative Design Services</h2>
-  <p class="section-intro">A few design categories I work with. Explore the areas where ideas become visual experiences.</p>
-  <div class="services">
-    <div class="service"><div class="ico">✦</div><h3>Logo Design</h3><p>Distinctive marks that help a brand become recognizable.</p></div>
-    <div class="service"><div class="ico">◈</div><h3>Brand Identity</h3><p>Consistent colors, typography and visual direction for brands.</p></div>
-    <div class="service"><div class="ico">▧</div><h3>Social Media Design</h3><p>Eye-catching posts and promotional graphics for digital platforms.</p></div>
-    <div class="service"><div class="ico">✎</div><h3>Vector Artwork</h3><p>Clean illustrations, icons and scalable vector visuals.</p></div>
-    <div class="service"><div class="ico">▣</div><h3>Poster &amp; Flyer</h3><p>Clear, engaging layouts that bring a message to life.</p></div>
-    <div class="service"><div class="ico">⌘</div><h3>Digital Graphics</h3><p>Creative visual assets for websites and online projects.</p></div>
+  <div class="container">
+    <div class="section-title">
+      <h2>My <span>Services</span></h2>
+      <p>Creative solutions for your ideas</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🎨</div>
+        <h3>Graphic Design</h3>
+        <p>Modern and attractive graphic designs for personal and business needs.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🖼️</div>
+        <h3>Poster Design</h3>
+        <p>Creative posters for events, promotions, entertainment and social media.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📱</div>
+        <h3>Social Media Design</h3>
+        <p>Eye-catching social media posts, banners and promotional graphics.</p>
+      </div>
+    </div>
   </div>
-</div>
 </section>
 
-<!-- PORTFOLIO -->
 <section id="portfolio">
-<div class="wrap">
-  <div class="section-tag">Selected concepts</div>
-  <h2 class="section-title">My Creative Gallery</h2>
-  <p class="section-intro">A sample gallery layout. Replace these demo cards with your real design work whenever you're ready.</p>
-  <div class="filters">
-    <button class="filter active" data-filter="all" type="button">All</button>
-    <button class="filter" data-filter="logo" type="button">Logo</button>
-    <button class="filter" data-filter="brand" type="button">Branding</button>
-    <button class="filter" data-filter="social" type="button">Social Media</button>
-    <button class="filter" data-filter="vector" type="button">Vector Art</button>
+  <div class="container">
+    <div class="section-title">
+      <h2>My <span>Portfolio</span></h2>
+      <p>Some creative demo concepts</p>
+    </div>
+    <div class="portfolio-grid">
+      <div class="portfolio-card">
+        <div class="portfolio-art">CREATIVE<br>POSTER</div>
+        <div class="portfolio-info">
+          <h3>Creative Poster</h3>
+          <p>Demo design concept</p>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-art alt1">MUSIC<br>VIBES</div>
+        <div class="portfolio-info">
+          <h3>Music Poster</h3>
+          <p>Demo design concept</p>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-art alt2">BRAND<br>IDENTITY</div>
+        <div class="portfolio-info">
+          <h3>Brand Design</h3>
+          <p>Demo design concept</p>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-art alt3">SPECIAL<br>EVENT</div>
+        <div class="portfolio-info">
+          <h3>Event Poster</h3>
+          <p>Demo design concept</p>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-art alt1">SOCIAL<br>MEDIA</div>
+        <div class="portfolio-info">
+          <h3>Social Media Post</h3>
+          <p>Demo design concept</p>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-art">YOUR<br>IDEA</div>
+        <div class="portfolio-info">
+          <h3>Custom Design</h3>
+          <p>Creative concept showcase</p>
+        </div>
+      </div>
+    </div>
   </div>
-  <div class="projects">
-    <article class="project" data-category="logo"><div class="art a">A✦</div><h3>Logo Concept</h3><p>Minimal identity concept · Demo</p></article>
-    <article class="project" data-category="brand"><div class="art b">BRAND</div><h3>Brand Identity</h3><p>Color and typography direction · Demo</p></article>
-    <article class="project" data-category="social"><div class="art c">SOCIAL</div><h3>Social Campaign</h3><p>Promotional visual concept · Demo</p></article>
-    <article class="project" data-category="vector"><div class="art d">VECTOR</div><h3>Vector Artwork</h3><p>Illustration style concept · Demo</p></article>
-    <article class="project" data-category="logo"><div class="art e">◆</div><h3>Geometric Mark</h3><p>Modern logo exploration · Demo</p></article>
-    <article class="project" data-category="social"><div class="art f">DESIGN</div><h3>Digital Poster</h3><p>Typography-led poster concept · Demo</p></article>
-  </div>
-  <p class="note">Demo artwork is used as a placeholder. Add your original work to make this gallery your own.</p>
-</div>
 </section>
 
-<!-- OUR TEAM -->
-<section class="team-section" id="team">
-<div class="wrap">
-  <div class="section-tag">The people behind the creativity</div>
-  <h2 class="section-title">Meet Our Creative Team</h2>
-  <p class="section-intro">Connect directly with our designers for posters, publicity artwork and creative projects.</p>
-
-  <div class="team-grid">
-
-    <article class="team-card">
-      <div class="team-top">
+<section id="team">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Creative <span>Team</span></h2>
+      <p>Meet the creative people behind the work</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card">
         <div class="team-avatar">AH</div>
-        <div>
-          <div class="team-role">Team Member 01</div>
-          <h3 class="team-name">Arif Hasan</h3>
+        <h3>Arif Hasan</h3>
+        <p class="team-role">Natok & Music Poster Design</p>
+        <p>Creative poster designer for natok and music projects.</p>
+        <div class="team-links">
+          <a href="https://wa.me/8801619955158" target="_blank">WhatsApp</a>
+          <a href="mailto:arifhasandesien58@gmail.com">Email</a>
         </div>
       </div>
-      <p class="team-expertise">Specialist in Natok &amp; Music Poster Design.</p>
-      <div class="team-details">
-        <div class="team-detail"><span class="detail-icon">✦</span><span>Natok &amp; Music Poster Design</span></div>
-        <div class="team-detail"><span class="detail-icon">☎</span><a href="tel:+8801619955158">+880 1619 955 158</a></div>
-        <div class="team-detail"><span class="detail-icon">✉</span><a href="mailto:arifhasandesien58@gmail.com">arifhasandesien58@gmail.com</a></div>
-      </div>
-      <div class="team-actions">
-        <a class="team-btn" href="https://wa.me/8801619955158" target="_blank" rel="noopener">WhatsApp</a>
-        <a class="team-btn email" href="mailto:arifhasandesien58@gmail.com">Email</a>
-      </div>
-    </article>
-
-    <article class="team-card">
-      <div class="team-top">
+      <div class="team-card">
         <div class="team-avatar">HJ</div>
-        <div>
-          <div class="team-role">Team Member 02</div>
-          <h3 class="team-name">Hafiz Mahmud Joy</h3>
+        <h3>Hafiz Mahmud Joy</h3>
+        <p class="team-role">Publicity & Poster Designer</p>
+        <p>Creative publicity and poster design specialist.</p>
+        <div class="team-links">
+          <a href="https://wa.me/8801816056355" target="_blank">WhatsApp</a>
+          <a href="mailto:rahmanmdhafizur2023@gmail.com">Email</a>
         </div>
       </div>
-      <p class="team-expertise">Specialist in Publicity Design &amp; Poster Design.</p>
-      <div class="team-details">
-        <div class="team-detail"><span class="detail-icon">✦</span><span>Publicity Designer · Poster Designer</span></div>
-        <div class="team-detail"><span class="detail-icon">☎</span><a href="tel:+8801816056355">+880 1816 056 355</a></div>
-        <div class="team-detail"><span class="detail-icon">✉</span><a href="mailto:rahmanmdhafizur2023@gmail.com">rahmanmdhafizur2023@gmail.com</a></div>
-      </div>
-      <div class="team-actions">
-        <a class="team-btn" href="https://wa.me/8801816056355" target="_blank" rel="noopener">WhatsApp</a>
-        <a class="team-btn email" href="mailto:rahmanmdhafizur2023@gmail.com">Email</a>
-      </div>
-    </article>
-
+    </div>
   </div>
-</div>
 </section>
 
-<!-- REVIEWS -->
-<section class="reviews-section" id="reviews">
-<div class="wrap">
-  <div class="section-tag">Kind words</div>
-  <h2 class="section-title">Client Reviews</h2>
-  <p class="section-intro">These are sample texts to show how reviews will look. They are not verified client testimonials.</p>
+<section id="reviews">
+  <div class="container">
+    <div class="section-title">
+      <h2>Client <span>Reviews</span></h2>
+      <p>Share your experience and feedback</p>
+    </div>
 
-  <div class="review-grid">
-    <article class="review-card">
-      <div class="review-stars">★★★★★</div>
-      <blockquote>“Creative work, clean details and a professional approach. The design feels modern and easy to remember.”</blockquote>
-      <div class="review-author">Sample Client 01</div>
-      <div class="review-kind">Example review</div>
-    </article>
-    <article class="review-card">
-      <div class="review-stars">★★★★★</div>
-      <blockquote>“Great communication and a lovely visual result. The final design matched the brief very well.”</blockquote>
-      <div class="review-author">Sample Client 02</div>
-      <div class="review-kind">Example review</div>
-    </article>
-    <article class="review-card">
-      <div class="review-stars">★★★★★</div>
-      <blockquote>“A fresh creative style with good attention to colour, layout and small details. Highly recommended.”</blockquote>
-      <div class="review-author">Sample Client 03</div>
-      <div class="review-kind">Example review</div>
-    </article>
-  </div>
-
-  <div class="review-form">
-    <h3>Leave a Review</h3>
-    <p>Your feedback helps me improve and create better designs.</p>
-    <form action="https://formsubmit.co/shakilgfx04@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="New Portfolio Review - Shakil Ahmed">
+    <form class="review-form" action="https://formsubmit.co/shakilgfx04@gmail.com" method="POST">
+      <h3>Write a Review</h3>
+      <input type="hidden" name="_subject" value="New Website Review - Shakil Creative">
+      <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="true">
-      <input type="text" name="_honey" style="display:none">
-      <div class="form-grid">
-        <div class="field">
-          <label for="review-name">Your name *</label>
-          <input id="review-name" name="Name" type="text" placeholder="Enter your name" required maxlength="80">
-        </div>
-        <div class="field">
-          <label for="review-email">Email (optional)</label>
-          <input id="review-email" name="Email" type="email" placeholder="you@example.com" maxlength="120">
-        </div>
-        <div class="field full">
-          <label for="review-rating">Your rating *</label>
-          <select id="review-rating" name="Rating" required>
-            <option value="">Choose a rating</option>
-            <option value="5 stars">★★★★★ — Excellent</option>
-            <option value="4 stars">★★★★ — Very good</option>
-            <option value="3 stars">★★★ — Good</option>
-            <option value="2 stars">★★ — Fair</option>
-            <option value="1 star">★ — Needs improvement</option>
-          </select>
-        </div>
-        <div class="field full">
-          <label for="review-message">Your comment *</label>
-          <textarea id="review-message" name="Comment" placeholder="Write your feedback here..." required minlength="5" maxlength="1000"></textarea>
-        </div>
+      <input type="hidden" name="_next" value="https://mrabirgfx.github.io/Abirgfx/">
+      <div class="field">
+        <input type="text" name="Name" placeholder="Your Name" required>
       </div>
-      <button class="btn review-submit" type="submit">Submit Review</button>
-      <p class="form-note">Reviews are sent to Shakil by email for approval. They will not appear publicly automatically. First-time FormSubmit email verification is required.</p>
+      <div class="field">
+        <input type="email" name="Email" placeholder="Your Email (optional)">
+      </div>
+      <div class="field">
+        <select name="Rating" required>
+          <option value="">Select Rating</option>
+          <option value="5 Stars">★★★★★ - Excellent</option>
+          <option value="4 Stars">★★★★ - Very Good</option>
+          <option value="3 Stars">★★★ - Good</option>
+          <option value="2 Stars">★★ - Average</option>
+          <option value="1 Star">★ - Poor</option>
+        </select>
+      </div>
+      <div class="field">
+        <textarea name="Review" placeholder="Write your review here..." required></textarea>
+      </div>
+      <button type="submit">Submit Review</button>
     </form>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <h4>Great Creative Work</h4>
+        <p>Very creative and professional design. Loved the overall presentation.</p>
+        <div class="example-label">DEMO REVIEW</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <h4>Beautiful Design</h4>
+        <p>Clean, modern and attractive design. Great experience.</p>
+        <div class="example-label">DEMO REVIEW</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <h4>Recommended</h4>
+        <p>Good creativity and attention to detail. Highly recommended.</p>
+        <div class="example-label">DEMO REVIEW</div>
+      </div>
+    </div>
   </div>
-</div>
 </section>
 
-<!-- CONTACT -->
-<section class="contact" id="contact">
-<div class="wrap contact-card">
-  <div class="section-tag">Have a project in mind?</div>
-  <h2 class="section-title">Let's create something memorable.</h2>
-  <p class="section-intro">Good design starts with a conversation. Tell me your idea, and let's turn it into something people remember.</p>
-  <div class="contact-links">
-    <a href="tel:+8801784892574">☎ +8801784892574</a>
-    <a href="https://wa.me/8801784892574" target="_blank" rel="noopener">WhatsApp Me</a>
-    <a href="mailto:shakilgfx04@gmail.com">✉ Email Me</a>
+<section id="contact">
+  <div class="container">
+    <div class="section-title">
+      <h2>Contact <span>Me</span></h2>
+      <p>Have a project or idea? Let's talk</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>WhatsApp</h3>
+        <p><a href="https://wa.me/8801784892574" target="_blank">+8801784892574</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Email</h3>
+        <p><a href="mailto:shakilgfx04@gmail.com">shakilgfx04@gmail.com</a></p>
+      </div>
+      <div class="contact-card">
+        <h3>Location</h3>
+        <p>Available for online projects</p>
+      </div>
+    </div>
   </div>
-</div>
 </section>
-
 </main>
 
-<a class="chat-float" href="https://wa.me/8801784892574?text=Hello%20Shakil%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20chat." target="_blank" rel="noopener" aria-label="Chat with Shakil on WhatsApp">
-  <span class="chat-icon">◉</span>
-  <span>Live Chat</span>
-</a>
+<footer>
+  <div class="container">
+    <p>© <span id="year"></span> Shakil Ahmed. All Rights Reserved.</p>
+    <p>Designed with creativity and passion.</p>
+  </div>
+</footer>
 
-<footer>© 2026 Shakil Ahmed · Creative Designer · Designed with passion.</footer>
+<a class="chat-float" href="https://wa.me/8801784892574?text=Hello%20Shakil%2C%20I%20want%20to%20contact%20you." target="_blank" aria-label="Chat on WhatsApp">☏</a>
 
 <script>
-const menuButton = document.querySelector('.menu-toggle');
-const nav = document.querySelector('#main-nav');
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
 
-menuButton.addEventListener('click', () => {
-  const open = nav.classList.toggle('open');
-  menuButton.setAttribute('aria-expanded', String(open));
-  menuButton.querySelector('.menu-label').textContent = open ? 'Close' : 'Menu';
+menuBtn.addEventListener('click', () => {
+  navLinks.classList.toggle('show');
+  menuBtn.textContent = navLinks.classList.contains('show') ? '✕' : '☰';
 });
 
-nav.querySelectorAll('a').forEach(link => {
+document.querySelectorAll('.nav-links a').forEach(link => {
   link.addEventListener('click', () => {
-    nav.classList.remove('open');
-    menuButton.setAttribute('aria-expanded', 'false');
-    menuButton.querySelector('.menu-label').textContent = 'Menu';
+    navLinks.classList.remove('show');
+    menuBtn.textContent = '☰';
   });
 });
 
-document.querySelectorAll('.filter').forEach(button => {
-  button.addEventListener('click', () => {
-    document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
-    button.classList.add('active');
-    const category = button.dataset.filter;
-    document.querySelectorAll('.project').forEach(card => {
-      card.style.display = (category === 'all' || card.dataset.category === category) ? '' : 'none';
-    });
-  });
-});
+document.getElementById('year').textContent = new Date().getFullYear();
 </script>
 
 </body>
