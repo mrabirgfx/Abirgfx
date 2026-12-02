@@ -1,143 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Shakil Ahmed — Creative Graphic Designer. Explore logo design, branding, social media and vector artwork.">
-<meta name="theme-color" content="#080f20">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#081426">
+<meta name="description" content="Shakil Ahmed — Creative Graphic Designer. Explore branding, food advertising, menus and social media design.">
 <title>Shakil Ahmed | Creative Designer</title>
 <style>
-:root{--bg:#080f20;--panel:#111d35;--panel2:#172743;--cyan:#55ddf5;--blue:#398cff;--text:#f5f8ff;--muted:#aab8cf}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.6}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{position:sticky;top:0;z-index:5;background:rgba(8,15,32,.92);backdrop-filter:blur(12px);border-bottom:1px solid #233451}
-.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:1px;font-size:20px}.brand span{color:var(--cyan)}
-nav{display:flex;gap:24px;flex-wrap:wrap}nav a{font-size:14px;color:var(--muted)}nav a:hover{color:var(--cyan)}
-.hero{padding:76px 0 65px;background:radial-gradient(ellipse at 80% 20%,#153d63 0,transparent 42%),linear-gradient(130deg,#0b1730,#080f20 70%)}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:34px}
-.eyebrow{color:var(--cyan);font-size:13px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
-h1{font-size:clamp(42px,6vw,70px);line-height:1.05;margin:14px 0 18px;letter-spacing:-2px}h1 span{display:inline-block;color:var(--cyan);background:linear-gradient(90deg,#55ddf5,#ffffff,#55ddf5);background-size:220% auto;background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:nameGlow 3s linear infinite,headlineFloat 2.8s ease-in-out infinite}
-@keyframes nameGlow{to{background-position:220% center}}
-@keyframes headlineFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-.headline-ticker{margin-top:18px;max-width:560px;overflow:hidden;border-top:1px solid rgba(85,221,245,.25);border-bottom:1px solid rgba(85,221,245,.25);padding:9px 0;color:var(--cyan);font-size:13px;font-weight:800;letter-spacing:2px;white-space:nowrap}
-.headline-ticker span{display:inline-block;padding-left:100%;animation:tickerMove 16s linear infinite}
-@keyframes tickerMove{to{transform:translateX(-100%)}}
-@media(prefers-reduced-motion:reduce){h1 span,.headline-ticker span{animation:none}}
-.lead{font-size:18px;color:#d0d9e8;max-width:650px}.sub{color:var(--muted);max-width:620px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border-radius:30px;font-weight:800;background:linear-gradient(100deg,var(--cyan),#7daaff);color:#071326}.btn.secondary{background:transparent;border:1px solid #456181;color:var(--text)}
-.profile-wrap{display:flex;justify-content:center;align-items:flex-end}.profile-frame{width:min(315px,70vw);height:auto;padding:0;margin:0;background:transparent;border:0;border-radius:0;box-shadow:none;transform:none;position:relative;line-height:0}.profile-frame:before{content:none;display:none}.profile-frame img{width:100%;height:auto;max-height:455px;object-fit:contain;object-position:center bottom;border:0;border-radius:0;display:block;filter:drop-shadow(0 18px 28px rgba(0,0,0,.28))}
-section{padding:76px 0}.section-tag{text-align:center;color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}.section-title{text-align:center;font-size:clamp(30px,4vw,42px);margin:7px 0 12px}.section-intro{text-align:center;color:var(--muted);max-width:690px;margin:0 auto 34px}
-.about-box{max-width:850px;margin:auto;background:linear-gradient(135deg,var(--panel),#0e1a30);border:1px solid #263d5d;padding:30px;border-radius:22px;color:#d4deed;text-align:center}.about-box strong{color:var(--cyan)}
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service,.project{background:var(--panel);border:1px solid #263b59;border-radius:18px;padding:22px;transition:.2s}.service:hover,.project:hover{transform:translateY(-5px);border-color:var(--cyan)}.service .ico{font-size:30px}.service h3,.project h3{margin:10px 0 5px}.service p,.project p{color:var(--muted);font-size:14px;margin:0}
-.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:25px 0}.filter{border:1px solid #365171;background:transparent;color:var(--muted);border-radius:25px;padding:9px 16px;cursor:pointer}.filter.active,.filter:hover{background:var(--cyan);color:#071326;border-color:var(--cyan)}
-.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.art{height:155px;border-radius:13px;display:grid;place-items:center;font-size:46px;font-weight:900;letter-spacing:2px;margin-bottom:15px;overflow:hidden}.art.a{background:linear-gradient(135deg,#213d75,#55ddf5);color:#071326}.art.b{background:linear-gradient(135deg,#6d3b98,#f3a6cf)}.art.c{background:linear-gradient(135deg,#f1b65d,#e96b53);color:#27152a}.art.d{background:linear-gradient(135deg,#193d46,#5ed7b0)}.art.e{background:linear-gradient(135deg,#292b55,#9c9fff)}.art.f{background:linear-gradient(135deg,#35465f,#a9c5e9)}
-.note{text-align:center;color:var(--muted);font-size:12px;margin-top:18px}
-.contact{background:linear-gradient(135deg,#102644,#10182c);border-top:1px solid #263b59;border-bottom:1px solid #263b59}.contact-card{text-align:center;max-width:760px;margin:auto}.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}.contact-links a{border:1px solid #385574;border-radius:25px;padding:10px 17px;color:#dceaff}.contact-links a:hover{border-color:var(--cyan);color:var(--cyan)}
-.projects.showcase{align-items:start}.project{padding:12px;overflow:hidden}.project-image{width:100%;aspect-ratio:1.45/1;object-fit:cover;display:block;border-radius:12px}.project-meta{padding:8px 7px 7px}.project-meta span{font-size:10px;letter-spacing:1.8px;color:var(--cyan);font-weight:900}.project-meta h3{font-size:20px;margin:6px 0}.project-meta p{margin:0;color:var(--muted);font-size:13px}\nfooter{text-align:center;padding:25px;color:#8495ae;font-size:13px}
-
-.resume-card,.review-card{max-width:900px;margin:0 auto;background:linear-gradient(135deg,#111d35,#0d1a30);border:1px solid #294363;border-radius:24px;box-shadow:0 18px 50px rgba(0,0,0,.18)}
-.resume-card{padding:34px;display:grid;grid-template-columns:1fr 180px;gap:28px;align-items:center}.resume-kicker{font-size:11px;letter-spacing:2px;color:var(--cyan);font-weight:900}.resume-copy h3{font-size:clamp(25px,4vw,34px);line-height:1.2;margin:10px 0}.resume-copy p{color:#c1cde0;max-width:650px}.skill-tags{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}.skill-tags span{font-size:12px;color:#d9f8ff;border:1px solid #315675;background:#102743;border-radius:20px;padding:7px 11px}.resume-contact{display:flex;gap:18px;flex-wrap:wrap;color:#b9c9df;font-size:13px;margin:18px 0}.resume-mark{display:grid;place-items:center;gap:12px;color:var(--cyan);font-size:11px;font-weight:900;letter-spacing:3px;text-align:center}.resume-monogram{width:140px;height:140px;border-radius:36px;display:grid;place-items:center;font-size:52px;font-weight:900;color:#071326;background:linear-gradient(135deg,var(--cyan),#7daaff);box-shadow:0 15px 40px rgba(85,221,245,.2)}
-.review-card{padding:30px}.review-card form{display:grid;gap:17px}.review-card label{display:grid;gap:8px;color:#dce8f8;font-size:14px;font-weight:700}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.review-card input,.review-card select,.review-card textarea{width:100%;font:inherit;color:var(--text);background:#09152a;border:1px solid #304969;border-radius:12px;padding:13px 14px;outline:none}.review-card input:focus,.review-card select:focus,.review-card textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(85,221,245,.1)}.review-card input::placeholder,.review-card textarea::placeholder{color:#71839e}.review-card textarea{resize:vertical;min-height:130px}.review-submit{border:0;cursor:pointer;font:inherit;width:max-content}.form-note{font-size:12px;color:#91a3bd;margin:0}.review-card select option{background:#0d1a30;color:white}
-@media(max-width:760px){.resume-card{grid-template-columns:1fr}.resume-mark{grid-row:1;grid-template-columns:auto auto;justify-content:start}.resume-monogram{width:76px;height:76px;border-radius:22px;font-size:30px}.form-grid{grid-template-columns:1fr}.review-card{padding:22px}}
-@media(max-width:760px){.hero-grid{grid-template-columns:1fr;text-align:center}.hero-copy{order:2}.profile-wrap{order:1}.lead,.sub{margin-left:auto;margin-right:auto}.actions{justify-content:center}.services,.projects{grid-template-columns:1fr 1fr}nav{gap:12px}}
-@media(max-width:520px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}nav{width:100%;justify-content:space-between;gap:8px}nav a{font-size:12px}.services,.projects{grid-template-columns:1fr}.hero{padding:42px 0}.profile-frame{width:190px}.hero-grid{gap:18px}h1{font-size:clamp(36px,10vw,48px)}section{padding:52px 0}.about-box{padding:22px 18px}}
-
-/* Responsive refinement: mobile-first layout fixes */
-html{scroll-padding-top:84px;overflow-x:hidden}
-body{overflow-x:hidden}
-img{max-width:100%}
-.wrap{width:min(1120px, calc(100% - 48px))}
-.nav{gap:18px}
-nav{align-items:center}
-.hero-grid{min-width:0}
-.hero-copy{min-width:0}
-h1{overflow-wrap:anywhere}
-.lead,.sub{overflow-wrap:break-word}
-.project,.service,.about-box,.review-card{min-width:0}
-.project-image{height:auto}
-.filters{max-width:100%}
-.filter{white-space:nowrap}
-.review-card form{min-width:0}
-.review-card input,.review-card select,.review-card textarea{min-width:0}
-@media(max-width:900px){
-  .wrap{width:min(100% - 40px,720px)}
-  .hero{padding:58px 0 50px}
-  .hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(210px,.85fr);gap:24px}
-  .profile-frame{width:min(100%,270px)}
-  .services,.projects{grid-template-columns:repeat(2,minmax(0,1fr))}
-  nav{gap:14px}
-}
+:root{--bg:#071426;--panel:#10223a;--panel2:#142b46;--cyan:#5be4f4;--blue:#78aaff;--text:#f4f8ff;--muted:#afbed2;--line:#29435f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;height:auto}
+.wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(7,20,38,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(91,228,244,.15)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-size:29px;font-weight:950;letter-spacing:-1.8px;line-height:1;color:var(--text);text-shadow:0 0 22px rgba(91,228,244,.18)}
+.brand span{color:var(--cyan)}
+nav{display:flex;align-items:center;gap:22px}
+nav a{font-size:13px;color:var(--muted);font-weight:650;transition:.2s}
+nav a:hover{color:var(--cyan)}
+.hero{padding:78px 0 72px;background:radial-gradient(ellipse at 80% 15%,rgba(35,105,151,.42),transparent 43%),linear-gradient(130deg,#0d1d36,#071426 72%)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,.62fr);gap:48px;align-items:center}
+.eyebrow,.section-tag{color:var(--cyan);font-size:11px;font-weight:850;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(42px,6.4vw,76px);line-height:1.04;letter-spacing:-3px;margin:15px 0 18px}
+h1 span{color:var(--cyan);background:linear-gradient(90deg,#5be4f4,#fff,#78aaff);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.lead{font-size:19px;color:#e1eafa;max-width:650px;margin:0 0 12px}
+.sub{color:var(--muted);max-width:650px;margin:0}
+.ticker{margin-top:22px;max-width:570px;border-block:1px solid rgba(91,228,244,.24);padding:9px 0;color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:2px;overflow:hidden;white-space:nowrap}
+.ticker span{display:inline-block;animation:move 19s linear infinite}
+@keyframes move{to{transform:translateX(-50%)}}
+.hero-mark{width:min(290px,100%);aspect-ratio:1;border-radius:34px;border:1px solid rgba(91,228,244,.22);background:linear-gradient(145deg,rgba(91,228,244,.14),rgba(120,170,255,.04));display:grid;place-items:center;margin:auto;box-shadow:0 24px 80px rgba(0,0,0,.22);position:relative;overflow:hidden}
+.hero-mark:before{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(91,228,244,.2);border-radius:50%}
+.hero-mark strong{font-size:clamp(70px,10vw,112px);letter-spacing:-9px;color:var(--cyan);text-shadow:0 0 34px rgba(91,228,244,.25)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border-radius:30px;font-weight:850;font-size:13px;background:linear-gradient(100deg,var(--cyan),#8bb7ff);color:#061426}
+.btn.secondary{background:transparent;border:1px solid #456181;color:var(--text)}
+section{padding:76px 0}
+.section-tag{text-align:center}
+.section-title{text-align:center;font-size:clamp(29px,4vw,43px);line-height:1.15;margin:8px 0 12px;letter-spacing:-1px}
+.section-intro{text-align:center;color:var(--muted);max-width:690px;margin:0 auto 34px}
+.about-box{max-width:850px;margin:auto;background:linear-gradient(135deg,var(--panel),#0d1a30);border:1px solid var(--line);padding:30px;border-radius:22px;color:#d4deed;text-align:center}
+.about-box strong{color:var(--cyan)}
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.service,.project{background:var(--panel);border:1px solid var(--line);border-radius:18px;min-width:0;transition:transform .2s,border-color .2s}
+.service{padding:22px}
+.service:hover,.project:hover{transform:translateY(-4px);border-color:var(--cyan)}
+.ico{font-size:28px;color:var(--cyan)}
+.service h3{margin:8px 0 4px;font-size:18px}
+.service p{margin:0;color:var(--muted);font-size:14px}
+.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:24px 0}
+.filter{border:1px solid #365171;background:transparent;color:var(--muted);border-radius:25px;padding:9px 15px;cursor:pointer;font:inherit;font-size:12px}
+.filter.active,.filter:hover{background:var(--cyan);color:#071426;border-color:var(--cyan)}
+.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px;align-items:start}
+.project{padding:11px;overflow:hidden}
+.project-image{display:block;width:100%;aspect-ratio:900/620;object-fit:cover;border-radius:12px;background:#14243a}
+.project-meta{padding:12px 7px 8px}
+.project-meta span{font-size:10px;letter-spacing:1.5px;color:var(--cyan);font-weight:900}
+.project-meta h3{font-size:19px;margin:5px 0 3px}
+.project-meta p{margin:0;color:var(--muted);font-size:13px}
+.note{text-align:center;color:var(--muted);font-size:12px;margin-top:20px}
+.contact{background:linear-gradient(135deg,#102644,#10182c);border-block:1px solid var(--line)}
+.contact-card{text-align:center;max-width:760px;margin:auto}
+.contact-links{display:flex;justify-content:center;gap:11px;flex-wrap:wrap;margin-top:24px}
+.contact-links a{border:1px solid #385574;border-radius:25px;padding:10px 16px;color:#dceaff;font-size:13px}
+.contact-links a:hover{border-color:var(--cyan);color:var(--cyan)}
+.review-card{max-width:900px;margin:auto;background:linear-gradient(135deg,#111d35,#0d1a30);border:1px solid #294363;border-radius:22px;padding:28px}
+.review-card form{display:grid;gap:15px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.review-card label{display:grid;gap:7px;color:#dce8f8;font-size:13px;font-weight:700}
+.review-card input,.review-card select,.review-card textarea{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--text);background:#09152a;border:1px solid #304969;border-radius:11px;padding:12px 13px}
+.review-card textarea{resize:vertical;min-height:120px}
+.review-submit{border:0;cursor:pointer;width:max-content}
+.form-note{font-size:12px;color:#91a3bd;margin:0}
+footer{text-align:center;padding:24px 15px;color:#8495ae;font-size:12px}
+@media(max-width:850px){.nav{gap:15px}nav{gap:13px}.hero-grid{gap:25px}.services,.projects{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){
-  html{scroll-padding-top:112px}
-  .wrap{width:calc(100% - 36px)}
-  header{position:sticky}
-  .nav{min-height:unset;padding:12px 0 10px;align-items:center;gap:9px}
-  .brand{font-size:19px;line-height:1.2}
-  nav{width:100%;display:flex;justify-content:flex-start;gap:8px;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;padding:2px 0 7px;scrollbar-width:none}
-  nav::-webkit-scrollbar{display:none}
-  nav a{flex:0 0 auto;font-size:12px;padding:6px 10px;border:1px solid rgba(85,221,245,.18);border-radius:20px;background:rgba(17,29,53,.72)}
-  .hero{padding:36px 0 42px}
-  .hero-grid{display:flex;flex-direction:column;gap:22px;text-align:center}
-  .profile-wrap{order:0;width:100%;justify-content:center}
-  .hero-copy{order:1;width:100%}
-  .profile-frame{width:min(52vw,205px);max-height:250px}
-  .profile-frame img{max-height:250px;width:100%;object-fit:contain}
-  .eyebrow{font-size:10px;letter-spacing:2px}
-  h1{font-size:clamp(34px,9vw,46px);line-height:1.08;letter-spacing:-1.2px;margin:10px 0 14px}
-  h1 span{display:inline}
-  .headline-ticker{max-width:100%;font-size:10px;letter-spacing:1.3px;margin:14px auto 0;padding:8px 0}
-  .lead{font-size:16px;line-height:1.5}
-  .sub{font-size:14px;line-height:1.65}
-  .actions{gap:9px;margin-top:20px}
-  .btn{padding:11px 16px;font-size:13px}
-  section{padding:48px 0}
-  .section-tag{font-size:10px;letter-spacing:2px}
-  .section-title{font-size:clamp(25px,7vw,33px);line-height:1.18}
-  .section-intro{font-size:14px;margin-bottom:24px}
-  .about-box{padding:21px 17px;font-size:14px;line-height:1.7;border-radius:17px}
-  .services,.projects{grid-template-columns:minmax(0,1fr);gap:14px}
-  .service{padding:19px}
-  .project{padding:10px;border-radius:16px}
-  .project-image{aspect-ratio:1.5/1}
-  .project-meta h3{font-size:18px}
-  .filters{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:2px 0 8px;margin:20px 0;scrollbar-width:none}
-  .filters::-webkit-scrollbar{display:none}
-  .filter{flex:0 0 auto;font-size:12px;padding:8px 13px}
-  .contact-links{gap:9px}
-  .contact-links a{font-size:13px;padding:9px 13px}
-  .resume-card,.review-card{padding:20px 16px;border-radius:18px}
-  .form-grid{grid-template-columns:minmax(0,1fr);gap:14px}
-  .review-card form{gap:14px}
-  .review-card label{font-size:13px}
-  .review-card input,.review-card select,.review-card textarea{font-size:16px;padding:12px}
-  .review-card textarea{min-height:115px}
-  .review-submit{width:100%}
-  footer{padding:22px 15px;font-size:12px}
+ html{scroll-padding-top:120px}
+ .wrap{width:calc(100% - 32px)}
+ .nav{min-height:unset;padding:13px 0 10px;align-items:flex-start;flex-direction:column;gap:12px}
+ .brand{font-size:27px}
+ nav{width:100%;gap:8px;overflow-x:auto;white-space:nowrap;padding:0 0 5px;scrollbar-width:none}
+ nav::-webkit-scrollbar{display:none}
+ nav a{flex:0 0 auto;font-size:12px;padding:6px 10px;border:1px solid rgba(91,228,244,.15);border-radius:20px}
+ .hero{padding:42px 0 48px}
+ .hero-grid{grid-template-columns:1fr;gap:24px;text-align:center}
+ .hero-mark{width:155px;border-radius:25px}
+ .hero-mark:before{width:120px;height:120px}
+ .hero-mark strong{font-size:68px;letter-spacing:-6px}
+ h1{font-size:clamp(37px,10vw,52px);letter-spacing:-1.7px}
+ .lead{font-size:16px}
+ .sub{font-size:14px}
+ .ticker{font-size:10px;letter-spacing:1.4px;margin:18px auto 0}
+ .actions{justify-content:center}
+ section{padding:52px 0}
+ .about-box{padding:21px 17px;font-size:14px}
+ .services,.projects{grid-template-columns:1fr;gap:14px}
+ .service{padding:19px}
+ .project{padding:10px}
+ .project-image{aspect-ratio:900/620;object-fit:cover}
+ .filters{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}
+ .filters::-webkit-scrollbar{display:none}
+ .filter{flex:0 0 auto}
+ .form-grid{grid-template-columns:1fr}
+ .review-card{padding:19px 15px}
+ .review-submit{width:100%}
 }
-@media(max-width:380px){
-  .wrap{width:calc(100% - 28px)}
-  .profile-frame{width:175px}
-  h1{font-size:33px}
-  .actions{flex-direction:column;align-items:stretch}
-  .btn{width:100%}
-}
-
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#home">SHAKIL<span>.</span></a><nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="wrap nav">
+<a class="brand" href="#home" aria-label="Shakil home">Shakil<span>.</span></a>
+<nav aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+</div></header>
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid">
-<div class="hero-copy"><div class="eyebrow">Creative mind · Visual storyteller</div>
+<div>
+<div class="eyebrow">Creative mind · Visual storyteller</div>
 <h1>Hi, I'm <span>Shakil Ahmed</span></h1>
-<div class="headline-ticker" aria-label="Shakil Ahmed, Creative Designer"><span>SHAKIL AHMED&nbsp; ✦ &nbsp;CREATIVE DESIGNER&nbsp; ✦ &nbsp;BRAND IDENTITY&nbsp; ✦ &nbsp;VISUAL STORYTELLER&nbsp; ✦ &nbsp;</span></div>
 <p class="lead">I turn ideas into visuals that make people stop, look and remember.</p>
-<p class="sub">I'm a professional graphic designer passionate about thoughtful design, strong visual identities and creative details. Let's make your next idea stand out.</p>
-<div class="actions"><a class="btn" href="#portfolio">Explore My Work</a><a class="btn secondary" href="#contact">Let's Talk</a></div></div>
-<div class="profile-wrap"><div class="profile-frame"><img src="shakil-profile.png" alt="Shakil Ahmed profile photo"></div></div>
+<p class="sub">I'm a creative graphic designer passionate about thoughtful design, strong visual identities and creative details. Let's make your next idea stand out.</p>
+<div class="ticker"><span>SHAKIL AHMED&nbsp; ✦ &nbsp;CREATIVE DESIGNER&nbsp; ✦ &nbsp;BRAND IDENTITY&nbsp; ✦ &nbsp;VISUAL STORYTELLER&nbsp; ✦ &nbsp;SHAKIL AHMED&nbsp; ✦ &nbsp;CREATIVE DESIGNER&nbsp; ✦ &nbsp;</span></div>
+<div class="actions"><a class="btn" href="#portfolio">Explore My Work</a><a class="btn secondary" href="#contact">Let's Talk</a></div>
+</div>
+<div class="hero-mark" aria-label="Shakil monogram"><strong>S</strong></div>
 </div></section>
 <section id="about"><div class="wrap"><div class="section-tag">A little about me</div><h2 class="section-title">Design with purpose. Create with passion.</h2><div class="about-box">Hello! I'm <strong>Shakil Ahmed</strong>, a Creative Designer. I believe great design is more than decoration — it communicates a message, builds trust and creates a memorable connection. I enjoy turning concepts into clean, engaging and meaningful visuals.</div></div></section>
-<section id="services"><div class="wrap"><div class="section-tag">What I do</div><h2 class="section-title">Creative Design Services</h2><p class="section-intro">A few design categories I work with. Explore the areas where ideas become visual experiences.</p>
+<section id="services"><div class="wrap"><div class="section-tag">What I do</div><h2 class="section-title">Creative Design Services</h2><p class="section-intro">Explore the areas where ideas become visual experiences.</p>
 <div class="services">
 <div class="service"><div class="ico">✦</div><h3>Logo Design</h3><p>Distinctive marks that help a brand become recognizable.</p></div>
 <div class="service"><div class="ico">◈</div><h3>Brand Identity</h3><p>Consistent colors, typography and visual direction for brands.</p></div>
@@ -147,19 +138,19 @@ h1{overflow-wrap:anywhere}
 <div class="service"><div class="ico">⌘</div><h3>Digital Graphics</h3><p>Creative visual assets for websites and online projects.</p></div>
 </div></div></section>
 <section id="portfolio"><div class="wrap"><div class="section-tag">Selected design samples</div><h2 class="section-title">My Creative Gallery</h2><p class="section-intro">Explore sample concepts across food advertising, restaurant menus, social media campaigns and brand identity.</p>
-<div class="filters"><button class="filter active" data-filter="all">All Designs</button><button class="filter" data-filter="food">Food Ads</button><button class="filter" data-filter="menu">Menu Cards</button><button class="filter" data-filter="social">Social Ads</button><button class="filter" data-filter="brand">Branding</button></div>
-<div class="projects showcase">
-<article class="project" data-category="food"><img class="project-image" src="designs/burger-ad.svg" alt="Burger food advertisement sample"><div class="project-meta"><span>FOOD ADVERTISEMENT</span><h3>The Big Bite</h3><p>Bold fast-food promotional artwork · Demo</p></div></article>
-<article class="project" data-category="food"><img class="project-image" src="designs/coffee-promo.svg" alt="Coffee cafe promotion sample"><div class="project-meta"><span>CAFE PROMOTION</span><h3>Coffee Moments</h3><p>Warm premium cafe campaign · Demo</p></div></article>
-<article class="project" data-category="menu"><img class="project-image" src="designs/menu-card.svg" alt="Restaurant menu card sample"><div class="project-meta"><span>RESTAURANT MENU</span><h3>The Garden Menu</h3><p>Elegant food menu card layout · Demo</p></div></article>
-<article class="project" data-category="menu"><img class="project-image" src="designs/pizza-menu.svg" alt="Pizza menu design sample"><div class="project-meta"><span>FOOD MENU DESIGN</span><h3>Slice Heaven</h3><p>Modern pizza menu concept · Demo</p></div></article>
-<article class="project" data-category="social"><img class="project-image" src="designs/social-ad.svg" alt="Social media advertisement sample"><div class="project-meta"><span>SOCIAL MEDIA AD</span><h3>Make Noise</h3><p>High-impact digital campaign · Demo</p></div></article>
-<article class="project" data-category="brand"><img class="project-image" src="designs/brand-kit.svg" alt="Brand identity sample"><div class="project-meta"><span>BRAND IDENTITY</span><h3>NŌR Brand Kit</h3><p>Logo, color palette and typography · Demo</p></div></article>
-</div><p class="note">These are illustrative demo concepts, not client projects. Replace them with your original work when ready.</p></div></section>
+<div class="filters" aria-label="Filter designs"><button class="filter active" data-filter="all">All Designs</button><button class="filter" data-filter="food">Food Ads</button><button class="filter" data-filter="menu">Menu Cards</button><button class="filter" data-filter="social">Social Ads</button><button class="filter" data-filter="brand">Branding</button></div>
+<div class="projects">
+<article class="project" data-category="food"><img class="project-image" src="designs/burger-ad.png" alt="Burger food advertisement" loading="lazy"><div class="project-meta"><span>FOOD ADVERTISEMENT</span><h3>The Big Bite</h3><p>Bold fast-food promotional artwork · Demo</p></div></article>
+<article class="project" data-category="food"><img class="project-image" src="designs/coffee-promo.png" alt="Coffee cafe promotion" loading="lazy"><div class="project-meta"><span>CAFE PROMOTION</span><h3>Coffee Moments</h3><p>Warm premium cafe campaign · Demo</p></div></article>
+<article class="project" data-category="menu"><img class="project-image" src="designs/menu-card.png" alt="Restaurant menu card" loading="lazy"><div class="project-meta"><span>RESTAURANT MENU</span><h3>The Garden Menu</h3><p>Elegant food menu card layout · Demo</p></div></article>
+<article class="project" data-category="menu"><img class="project-image" src="designs/pizza-menu.png" alt="Pizza menu design" loading="lazy"><div class="project-meta"><span>FOOD MENU DESIGN</span><h3>Slice Heaven</h3><p>Modern pizza menu concept · Demo</p></div></article>
+<article class="project" data-category="social"><img class="project-image" src="designs/social-ad.png" alt="Social media advertisement" loading="lazy"><div class="project-meta"><span>SOCIAL MEDIA AD</span><h3>Make Noise</h3><p>High-impact digital campaign · Demo</p></div></article>
+<article class="project" data-category="brand"><img class="project-image" src="designs/brand-kit.png" alt="Brand identity concept" loading="lazy"><div class="project-meta"><span>BRAND IDENTITY</span><h3>NŌR Brand Kit</h3><p>Logo, color palette and typography · Demo</p></div></article>
+</div><p class="note">These are illustrative demo concepts, not client projects. Replace them with your original work when ready.</p>
+</div></section>
 <section id="reviews"><div class="wrap"><div class="section-tag">Your feedback matters</div><h2 class="section-title">Leave a Review</h2><p class="section-intro">Have we worked together? Share your experience and let me know what you think.</p>
-<div class="review-card"><form action="https://formsubmit.co/shakilgfx04@gmail.com" method="POST"><input type="hidden" name="_subject" value="New Portfolio Website Review"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" style="display:none"><div class="form-grid"><label>Your name<input type="text" name="Name" placeholder="Enter your name" required maxlength="80"></label><label>Email (optional)<input type="email" name="Email" placeholder="you@example.com"></label></div><label>Rating<select name="Rating" required><option value="" disabled selected>Select a rating</option><option>★★★★★ - Excellent</option><option>★★★★☆ - Very good</option><option>★★★☆☆ - Good</option><option>★★☆☆☆ - Fair</option><option>★☆☆☆☆ - Needs improvement</option></select></label><label>Your comment<textarea name="Review" rows="5" placeholder="Write your feedback here..." required maxlength="1500"></textarea></label><button class="btn review-submit" type="submit">Submit Review ↗</button><p class="form-note">Your feedback will be sent privately to Shakil for review. Please don't include sensitive information.</p></form></div></div></section>
-<section class="contact" id="contact"><div class="wrap contact-card"><div class="section-tag">Have a project in mind?</div><h2 class="section-title">Let's create something memorable.</h2><p class="section-intro">Good design starts with a conversation. Tell me your idea, and let's turn it into something people remember.</p>
-<div class="contact-links"><a href="tel:+8801784892574">☎ +8801784892574</a><a href="https://wa.me/8801784892574" target="_blank" rel="noopener">WhatsApp Me</a><a href="mailto:shakilgfx04@gmail.com">✉ Email Me</a></div></div></section>
+<div class="review-card"><form action="https://formsubmit.co/shakilgfx04@gmail.com" method="POST"><input type="hidden" name="_subject" value="New Portfolio Website Review"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><div class="form-grid"><label>Your name<input type="text" name="Name" placeholder="Enter your name" required maxlength="80"></label><label>Email (optional)<input type="email" name="Email" placeholder="you@example.com"></label></div><label>Rating<select name="Rating" required><option value="" disabled selected>Select a rating</option><option>★★★★★ - Excellent</option><option>★★★★☆ - Very good</option><option>★★★☆☆ - Good</option><option>★★☆☆☆ - Fair</option><option>★☆☆☆☆ - Needs improvement</option></select></label><label>Your comment<textarea name="Review" rows="5" placeholder="Write your feedback here..." required maxlength="1500"></textarea></label><button class="btn review-submit" type="submit">Submit Review ↗</button><p class="form-note">Your feedback will be sent privately to Shakil for review. First-time FormSubmit email activation may be required.</p></form></div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-card"><div class="section-tag">Have a project in mind?</div><h2 class="section-title">Let's create something memorable.</h2><p class="section-intro">Good design starts with a conversation. Tell me your idea, and let's turn it into something people remember.</p><div class="contact-links"><a href="tel:+8801784892574">☎ +8801784892574</a><a href="https://wa.me/8801784892574" target="_blank" rel="noopener">WhatsApp Me</a><a href="mailto:shakilgfx04@gmail.com">✉ Email Me</a></div></div></section>
 </main>
 <footer>© 2026 Shakil Ahmed · Creative Designer · Designed with passion.</footer>
 <script>
@@ -168,7 +159,7 @@ document.querySelectorAll('.filter').forEach(button=>button.addEventListener('cl
  button.classList.add('active');
  const category=button.dataset.filter;
  document.querySelectorAll('.project').forEach(card=>{
-  card.style.display=(category==='all'||card.dataset.category===category)?'block':'none';
+  card.hidden=!(category==='all'||card.dataset.category===category);
  });
 }));
 </script>
