@@ -121,10 +121,24 @@ body{width:100%;max-width:100%;overflow-x:hidden}
 @media(max-width:800px){.subscription-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:620px){.subscription-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.subscription-category{min-height:126px;padding:14px 8px}.subscription-icon{width:48px;height:48px;font-size:22px}.subscription-category strong{font-size:13px}.subscription-plans{grid-template-columns:1fr}.subscription-detail{padding:19px 15px}.subscription-actions{flex-direction:column}.subscription-actions a{width:100%}}
 
+
+/* Private team chat — matches the existing navy/cyan design */
+.team-chat-section{background:radial-gradient(ellipse at 85% 15%,rgba(21,61,99,.28),transparent 48%)}
+.team-chat-shell{max-width:900px;margin:28px auto 0;background:linear-gradient(145deg,#142440,#0d192d);border:1px solid #2b4567;border-radius:22px;overflow:hidden;box-shadow:0 16px 38px rgba(0,0,0,.18)}
+.team-chat-head{padding:22px 24px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.team-chat-head h3{margin:0;color:var(--cyan);font-size:20px}.team-chat-head p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.chat-security{font-size:11px;font-weight:800;letter-spacing:.8px;color:#8ff0c0;border:1px solid rgba(143,240,192,.3);background:rgba(32,185,104,.08);padding:7px 11px;border-radius:20px}
+.team-chat-body{padding:clamp(16px,4vw,26px)}
+.chat-tabs{display:flex;gap:8px;margin-bottom:18px}.chat-tab{border:1px solid #385574;background:transparent;color:var(--muted);padding:9px 17px;border-radius:22px;cursor:pointer;font-weight:700}.chat-tab.active{background:var(--cyan);border-color:var(--cyan);color:#071326}
+.chat-auth-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.chat-auth-grid .field.full{grid-column:1/-1}.chat-auth-grid .field input{width:100%;min-width:0;border:1px solid #385574;border-radius:11px;background:#0b162a;color:var(--text);padding:12px 13px;font:inherit;font-size:14px}
+.chat-action{width:100%;border:0;cursor:pointer;margin-top:16px}.chat-status{padding:12px 14px;border-radius:12px;background:#0b162a;border:1px solid #385574;color:#dce6f5;font-size:13px;margin:0 0 16px;overflow-wrap:anywhere}.chat-status.warn{border-color:#8b6c34;color:#ffda91}.chat-status.error{border-color:#9d4b5a;color:#ffb6c0}.chat-status.success{border-color:#277c5a;color:#a6f0c7}
+.chat-hidden{display:none!important}.chat-room{border:1px solid #385574;border-radius:15px;overflow:hidden;background:#0b162a}.chat-room-top{padding:13px 15px;border-bottom:1px solid #263b59;display:flex;justify-content:space-between;align-items:center;gap:10px}.chat-room-top strong{color:var(--cyan)}.chat-room-top button{border:1px solid #456181;background:transparent;color:var(--text);border-radius:18px;padding:6px 12px;cursor:pointer}.chat-messages{height:330px;overflow-y:auto;padding:15px;display:flex;flex-direction:column;gap:10px}.chat-bubble{max-width:85%;align-self:flex-start;padding:9px 12px;border-radius:13px;background:#172743;border:1px solid #2b4567;overflow-wrap:anywhere}.chat-bubble.mine{align-self:flex-end;background:#123c55;border-color:#28718a}.chat-bubble strong{display:block;color:var(--cyan);font-size:11px;margin-bottom:3px}.chat-bubble p{margin:0;white-space:pre-wrap;font-size:14px}.chat-bubble time{display:block;text-align:right;color:#93a6c1;font-size:10px;margin-top:4px}.chat-compose{display:flex;gap:9px;padding:12px;border-top:1px solid #263b59}.chat-compose input{flex:1;min-width:0;border:1px solid #385574;border-radius:11px;background:#101f37;color:var(--text);padding:11px 12px;font:inherit}.chat-compose button{border:0;border-radius:11px;padding:0 18px;background:linear-gradient(100deg,var(--cyan),#7daaff);color:#071326;font-weight:900;cursor:pointer}.chat-footnote{text-align:center;color:var(--muted);font-size:11px;margin:14px 0 0}
+@media(max-width:620px){.team-chat-head{padding:18px}.chat-auth-grid{grid-template-columns:1fr}.chat-auth-grid .field.full{grid-column:auto}.chat-messages{height:290px}.chat-compose{padding:9px}.chat-compose button{padding:0 13px}}
+
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><div class="nav-top"><a class="brand" href="#home">SHAKIL<span>.</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰ <span class="menu-label">Menu</span></button></div><nav id="main-nav"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#subscriptions">Subscriptions</a><a href="#portfolio">Portfolio</a><a href="#team">Our Team</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="wrap nav"><div class="nav-top"><a class="brand" href="#home">SHAKIL<span>.</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰ <span class="menu-label">Menu</span></button></div><nav id="main-nav"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#subscriptions">Subscriptions</a><a href="#portfolio">Portfolio</a><a href="#team">Our Team</a><a href="#team-chat">Team Chat</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav></div></header>
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid"><div class="hero-copy"><div class="eyebrow">Creative mind · Visual storyteller</div><h1>Hi, I'm <span>Shakil Ahmed</span></h1><div class="headline-ticker" aria-label="Shakil Ahmed, Creative Designer"><span>SHAKIL AHMED&nbsp; ✦ &nbsp;CREATIVE DESIGNER&nbsp; ✦ &nbsp;BRAND IDENTITY&nbsp; ✦ &nbsp;VISUAL STORYTELLER&nbsp; ✦ &nbsp;</span></div><p class="lead">I turn ideas into visuals that make people stop, look and remember.</p><p class="sub">I'm a professional graphic designer passionate about thoughtful design, strong visual identities and creative details. Let's make your next idea stand out.</p><div class="actions"><a class="btn" href="#portfolio">Explore My Work</a><a class="btn secondary" href="#contact">Let's Talk</a></div></div><div class="profile-wrap"><figure class="profile-frame"><img src="shakil-profile.png" alt="Shakil Ahmed profile photo"></figure></div></div></section>
 <section id="about"><div class="wrap"><div class="section-tag">A little about me</div><h2 class="section-title">Design with purpose. Create with passion.</h2><div class="about-box">Hello! I'm <strong>Shakil Ahmed</strong>, a Creative Designer. I believe great design is more than decoration — it communicates a message, builds trust and creates a memorable connection. I enjoy turning concepts into clean, engaging and meaningful visuals.</div></div></section>
@@ -195,6 +209,24 @@ body{width:100%;max-width:100%;overflow-x:hidden}
 </div>
 </div></section>
 
+
+<section class="team-chat-section" id="team-chat"><div class="wrap">
+<div class="section-tag">Private workspace</div><h2 class="section-title">Our Team Chat</h2>
+<p class="section-intro">A private space for approved team members to communicate and share updates.</p>
+<div class="team-chat-shell">
+ <div class="team-chat-head"><div><h3>✦ SAGFX Studio Team</h3><p>One private group · Members only</p></div><span class="chat-security">🔒 PRIVATE &amp; SECURE</span></div>
+ <div class="team-chat-body">
+  <div id="chat-config-warning" class="chat-status warn">Login and chat will be activated after connecting your private Supabase project. Your existing website sections remain unchanged.</div>
+  <div id="chat-auth-panel">
+   <div class="chat-tabs"><button type="button" class="chat-tab active" id="chat-login-tab">Login</button><button type="button" class="chat-tab" id="chat-register-tab">Create Account</button></div>
+   <form id="chat-login-form"><div class="chat-auth-grid"><div class="field full"><label for="chat-login-email">Email address</label><input id="chat-login-email" type="email" autocomplete="email" required placeholder="your@email.com"></div><div class="field full"><label for="chat-login-password">Password</label><input id="chat-login-password" type="password" autocomplete="current-password" required minlength="8" placeholder="Enter your password"></div></div><button class="btn chat-action" type="submit">Login to Team Chat</button></form>
+   <form id="chat-register-form" class="chat-hidden"><div class="chat-auth-grid"><div class="field"><label for="chat-register-name">Your name</label><input id="chat-register-name" type="text" required maxlength="60" placeholder="Full name"></div><div class="field"><label for="chat-register-email">Email address</label><input id="chat-register-email" type="email" autocomplete="email" required placeholder="your@email.com"></div><div class="field full"><label for="chat-register-password">Create password (minimum 8 characters)</label><input id="chat-register-password" type="password" autocomplete="new-password" required minlength="8" placeholder="Create a strong password"></div></div><button class="btn chat-action" type="submit">Request Team Access</button><p class="chat-footnote">New accounts stay pending until the website owner approves them.</p></form>
+  </div>
+  <div id="chat-member-panel" class="chat-hidden"><div id="chat-member-status" class="chat-status"></div><div id="chat-room" class="chat-room chat-hidden"><div class="chat-room-top"><strong>● General Team Group</strong><button type="button" id="chat-logout">Log out</button></div><div id="chat-messages" class="chat-messages" aria-live="polite"></div><form id="chat-send-form" class="chat-compose"><input id="chat-message-input" type="text" maxlength="2000" autocomplete="off" placeholder="Write a message…" required><button type="submit">Send</button></form></div></div>
+  <p class="chat-footnote">Access is restricted by database security policies. Only approved accounts can read or send group messages.</p>
+ </div>
+</div></div></section>
+
 <section class="reviews-section" id="reviews"><div class="wrap">
 <div class="section-tag">Kind words</div><h2 class="section-title">Client Reviews</h2>
 <p class="section-intro">A few example comments to show how reviews will look. These are sample texts, not verified client testimonials.</p>
@@ -219,6 +251,7 @@ body{width:100%;max-width:100%;overflow-x:hidden}
 </main>
 <a class="chat-float" href="https://wa.me/8801784892574?text=Hello%20Shakil%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20chat." target="_blank" rel="noopener noreferrer" aria-label="Chat with Shakil on WhatsApp"><span class="chat-icon">◉</span><span>Live Chat</span></a>
 <footer>© 2026 Shakil Ahmed · Creative Designer · Designed with passion.</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const menuButton=document.querySelector('.menu-toggle');
 const nav=document.querySelector('#main-nav');
@@ -256,6 +289,36 @@ subscriptionButtons.forEach(button=>button.addEventListener('click',()=>{
  subscriptionDetail.classList.add('show');subscriptionDetail.setAttribute('aria-hidden','false');
  if(window.matchMedia('(max-width: 620px)').matches){subscriptionDetail.scrollIntoView({behavior:'smooth',block:'start'});}
 }));
+
+
+/* Supabase-powered private team group chat.
+   Add your Supabase Project URL and anon/publishable key below after setup.
+   Never put a service_role key in this public HTML file. */
+const SUPABASE_URL = 'YOUR_SUPABASE_PROJECT_URL';
+const SUPABASE_ANON_KEY = 'YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY';
+const chatConfigured = SUPABASE_URL.startsWith('https://') && !SUPABASE_URL.includes('YOUR_') && SUPABASE_ANON_KEY && !SUPABASE_ANON_KEY.includes('YOUR_');
+const chatConfigWarning=document.getElementById('chat-config-warning');
+const chatAuthPanel=document.getElementById('chat-auth-panel');
+const chatMemberPanel=document.getElementById('chat-member-panel');
+const chatMemberStatus=document.getElementById('chat-member-status');
+const chatRoom=document.getElementById('chat-room');
+const chatMessages=document.getElementById('chat-messages');
+let teamSupabase=null, teamChatUser=null, teamChatChannel=null;
+function showChatStatus(el,msg,type=''){el.classList.remove('chat-hidden');el.textContent=msg;el.className='chat-status'+(type?' '+type:'');}
+function chatEscape(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function switchChatTab(mode){const login=mode==='login';document.getElementById('chat-login-form').classList.toggle('chat-hidden',!login);document.getElementById('chat-register-form').classList.toggle('chat-hidden',login);document.getElementById('chat-login-tab').classList.toggle('active',login);document.getElementById('chat-register-tab').classList.toggle('active',!login);}
+document.getElementById('chat-login-tab').addEventListener('click',()=>switchChatTab('login'));
+document.getElementById('chat-register-tab').addEventListener('click',()=>switchChatTab('register'));
+function renderChatMessage(message){const own=message.user_id===teamChatUser?.id;const bubble=document.createElement('div');bubble.className='chat-bubble'+(own?' mine':'');const when=message.created_at?new Date(message.created_at).toLocaleString():'';bubble.innerHTML='<strong>'+chatEscape(message.display_name||'Team member')+'</strong><p>'+chatEscape(message.body||'')+'</p><time>'+chatEscape(when)+'</time>';chatMessages.appendChild(bubble);chatMessages.scrollTop=chatMessages.scrollHeight;}
+async function loadTeamMessages(){const {data,error}=await teamSupabase.from('team_messages').select('id,user_id,display_name,body,created_at').order('created_at',{ascending:true}).limit(100);if(error){showChatStatus(chatMemberStatus,'Could not load messages: '+error.message,'error');return;}chatMessages.innerHTML='';(data||[]).forEach(renderChatMessage);}
+async function openTeamRoom(){chatRoom.classList.remove('chat-hidden');await loadTeamMessages();if(teamChatChannel)await teamSupabase.removeChannel(teamChatChannel);teamChatChannel=teamSupabase.channel('private-team-group').on('postgres_changes',{event:'INSERT',schema:'public',table:'team_messages'},payload=>renderChatMessage(payload.new)).subscribe();}
+async function refreshTeamChat(){if(!teamSupabase)return;const {data:{session}}=await teamSupabase.auth.getSession();teamChatUser=session?.user||null;if(!teamChatUser){chatAuthPanel.classList.remove('chat-hidden');chatMemberPanel.classList.add('chat-hidden');return;}chatAuthPanel.classList.add('chat-hidden');chatMemberPanel.classList.remove('chat-hidden');chatRoom.classList.add('chat-hidden');const {data:profile,error}=await teamSupabase.from('team_profiles').select('display_name,is_approved').eq('id',teamChatUser.id).maybeSingle();if(error||!profile){showChatStatus(chatMemberStatus,'Your account profile is not ready. Please contact the website administrator.','error');return;}if(!profile.is_approved){showChatStatus(chatMemberStatus,'Your account is awaiting admin approval. You can log in again after the owner approves your access.','warn');return;}showChatStatus(chatMemberStatus,'Welcome, '+profile.display_name+'. You have approved access to the private group.','success');await openTeamRoom();}
+if(chatConfigured && window.supabase){teamSupabase=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);chatConfigWarning.classList.add('chat-hidden');refreshTeamChat();teamSupabase.auth.onAuthStateChange(()=>{setTimeout(refreshTeamChat,0);});}
+else{chatConfigWarning.textContent='Setup required: connect your Supabase project and add its Project URL and anon/publishable key in this file. Until then, login and messaging are intentionally inactive.';}
+document.getElementById('chat-register-form').addEventListener('submit',async e=>{e.preventDefault();if(!teamSupabase){showChatStatus(chatConfigWarning,'Supabase is not connected yet. Complete the backend setup first.','warn');return;}const name=document.getElementById('chat-register-name').value.trim(),email=document.getElementById('chat-register-email').value.trim(),password=document.getElementById('chat-register-password').value;const {error}=await teamSupabase.auth.signUp({email,password,options:{data:{display_name:name}}});if(error){showChatStatus(chatConfigWarning,error.message,'error');return;}showChatStatus(chatConfigWarning,'Registration submitted. Verify your email if requested, then wait for the owner to approve your account.','success');e.target.reset();switchChatTab('login');});
+document.getElementById('chat-login-form').addEventListener('submit',async e=>{e.preventDefault();if(!teamSupabase){showChatStatus(chatConfigWarning,'Supabase is not connected yet. Complete the backend setup first.','warn');return;}const email=document.getElementById('chat-login-email').value.trim(),password=document.getElementById('chat-login-password').value;const {error}=await teamSupabase.auth.signInWithPassword({email,password});if(error){showChatStatus(chatConfigWarning,error.message,'error');return;}await refreshTeamChat();});
+document.getElementById('chat-logout').addEventListener('click',async()=>{if(teamChatChannel){await teamSupabase.removeChannel(teamChatChannel);teamChatChannel=null;}await teamSupabase.auth.signOut();chatMessages.innerHTML='';await refreshTeamChat();});
+document.getElementById('chat-send-form').addEventListener('submit',async e=>{e.preventDefault();const input=document.getElementById('chat-message-input'),body=input.value.trim();if(!body||!teamChatUser)return;const {data:profile}=await teamSupabase.from('team_profiles').select('display_name,is_approved').eq('id',teamChatUser.id).maybeSingle();if(!profile?.is_approved){showChatStatus(chatMemberStatus,'Your account is not approved to send messages.','error');return;}const {error}=await teamSupabase.from('team_messages').insert({user_id:teamChatUser.id,display_name:profile.display_name,body});if(error){showChatStatus(chatMemberStatus,'Message not sent: '+error.message,'error');return;}input.value='';});
 </script>
 </body>
 </html>
